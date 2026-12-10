@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.cache/
+.vercel/
+.snappy-backup-*/
+.DS_Store
+*.zip
