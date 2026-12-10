@@ -1,0 +1,19 @@
+{
+  "name": "snappy-phase2",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Snappy Phase 2 prototype: AI-assisted all-in concert ticket comparison on synthetic listings",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node --test tests/*.test.js",
+    "eval": "node --env-file-if-exists=.env scripts/run-eval.js"
+  },
+  "engines": {
+    "node": ">=20.6"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.8.0",
+    "zod": "^4.6.7"
+  }
+}

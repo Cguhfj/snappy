@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Snappy — All-in Ticket Compare</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="banner" role="note">Prototype · <strong>synthetic listings</strong> · sellers are mock integrations · nothing is bought, booked or sent</div>
+  <header class="top">
+    <div class="brand">snappy<span>.</span></div>
+    <nav class="tabs" role="tablist">
+      <button class="tab is-active" data-tab="compare" role="tab">Compare</button>
+      <button class="tab" data-tab="review" role="tab">Review queue <span id="review-count" class="pill">0</span></button>
+      <button class="tab" data-tab="about" role="tab">How it works</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tab-compare" class="panel">
+      <div class="event" id="event"></div>
+      <form id="search" class="search">
+        <label>Tickets <input type="number" name="qty" min="1" max="8" value="2" required /></label>
+        <label>Budget per ticket, all-in ($) <input type="number" name="budget" min="0" step="1" value="150" placeholder="No limit" /></label>
+        <fieldset class="tiers"><legend>Seating (leave empty for any)</legend><div id="tier-boxes"></div></fieldset>
+        <label class="check"><input type="checkbox" name="needTogether" checked /> Seats must be together</label>
+        <fieldset class="engine"><legend>Engine</legend>
+          <label class="check"><input type="radio" name="engine" value="ai" checked /> AI-assisted</label>
+          <label class="check"><input type="radio" name="engine" value="rules" /> Rules baseline (no AI)</label>
+        </fieldset>
+        <button type="submit" class="primary">Compare all-in prices</button>
+      </form>
+      <div id="meta" class="meta"></div>
+      <div id="results"></div>
+    </section>
+
+    <section id="tab-review" class="panel" hidden>
+      <h2>Human review queue</h2>
+      <p class="muted">Listings Snappy could not compare with confidence. A reviewer approves, corrects the seat tier, or marks fees as unverifiable. Corrections are saved to <code>data/overrides.json</code> and applied to every later comparison.</p>
+      <label class="reviewer">Reviewer name <input id="reviewer" value="" placeholder="e.g. F.E." /></label>
+      <div id="review-list"></div>
+    </section>
+
+    <section id="tab-about" class="panel" hidden>
+      <h2>How Snappy works</h2>
+      <ol class="flow">
+        <li><strong>Input</strong> — the fan sets quantity, an all-in budget per ticket, seating, and whether seats must be together.</li>
+        <li><strong>AI reads the listings</strong> — Claude turns each seller's messy text (“LL Sideline 108”, “+ $21 service fee per ticket…”) into a standard seat tier, fee amounts, seats-together and a confidence level. It does not do maths or rank.</li>
+        <li><strong>Code compares</strong> — plain code computes the all-in price per ticket, applies the budget and filters, and ranks.</li>
+        <li><strong>Safeguards</strong> — anything with unverifiable fees, an unclear seat tier, low confidence, or unconfirmed adjacency is never shown as a best option; it goes to “Needs checking” and the review queue.</li>
+        <li><strong>Action</strong> — the fan opens the seller (mock link) or sets a price alert (simulated). Snappy never buys and never says “buy now” or “wait”.</li>
+        <li><strong>Feedback</strong> — fans report a wrong total; reviewers correct listings, and corrections apply from then on.</li>
+      </ol>
+      <p class="muted">Switch the engine to “Rules baseline” to see what conventional software does with the same listings.</p>
+    </section>
+  </main>
+
+  <dialog id="report">
+    <form method="dialog">
+      <h3>Report a problem with this listing</h3>
+      <p id="report-what" class="muted"></p>
+      <label>What was wrong? <select id="report-kind"><option value="fees">The total was wrong at checkout</option><option value="tier">The seat tier was wrong</option><option value="other">Something else</option></select></label>
+      <menu><button value="cancel">Cancel</button><button id="report-send" value="ok" class="primary">Send to review</button></menu>
+    </form>
+  </dialog>
+  <div id="toast" class="toast" role="status"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
