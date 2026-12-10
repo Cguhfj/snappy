@@ -1,106 +1,72 @@
-# Snappy: DC concert finder with an AI all-in price check
+# Snappy — Phase 2 prototype
 
-Snappy lists upcoming Washington, DC concerts, shows how AI can turn messy ticket-fee text into one comparable all-in price, and helps friends plan the night. It is a class prototype: **the concerts are real, but the seller listings and prices in the price check are simulated.** Snappy never sells or buys tickets.
+**Group 4 (Undergraduate)** · I.B., C.B., G.I., F.E., E.Q.
+AI Applications in Marketing Strategy · Prof. Mike Tadesse · Fall 2026
 
-## Links
+Snappy compares the **all-in price** of concert tickets across sellers. Claude reads each seller's messy listing text and turns it into a standard seat tier and fee amounts. Plain code then does the maths, ranks the options and flags anything it cannot verify. Snappy never buys tickets and never says “buy now” or “wait”.
 
-| What | Link |
-|---|---|
-| Repository | https://github.com/Cguhfj/snappy |
-| Running prototype | Run it locally with the steps below, then open http://localhost:3000 |
-| Self-running demo (7 steps with captions) | http://localhost:3000/?demo=1 (clears Snappy data saved in that browser) |
-| Earlier Phase 2 prototype | [`snappy/`](snappy/), with its own README and evidence |
+> ⚠️ **All listings are synthetic.** Sellers A–D are mock integrations. Seller links, price alerts and purchases are simulated. See *Data status* below.
 
-## Set up and run
+## Run it (about 3 minutes)
 
-You need [Node.js](https://nodejs.org) 20.6 or newer and a modern browser. No API key is needed.
+Requires **Node.js 20.6 or newer** (`node -v`).
 
-```sh
-git clone https://github.com/Cguhfj/snappy.git
-cd snappy
+```bash
 npm install
-npm start
+cp .env.example .env      # then paste the team's Anthropic API key into .env
+npm start                 # open http://localhost:3000
 ```
 
-Open http://localhost:3000. If that port is busy, run `PORT=3001 npm start` and open http://localhost:3001.
+Without a key the app still runs, using the **rules baseline**, and says so on screen.
 
-Other commands:
+### Demo script (input → AI → output → action → human review)
+1. **Input:** 2 tickets, $150 all-in, seats together, engine = *AI-assisted* → **Compare**.
+2. **AI + output:** each card shows the standard tier, the fee breakdown, the raw listing text it relied on, and the AI's confidence. “Needs checking” lists anything not verifiable.
+3. **Baseline:** switch the engine to *Rules baseline* and compare again; note which options disappear or move to “Needs checking”.
+4. **Action:** *Go to seller* (mock link) or *Set price alert* (simulated). *Report a problem* sends a listing back to review.
+5. **Human review:** open **Review queue**, type your name, correct a tier or mark fees unverifiable; the comparison re-runs with the correction applied.
 
-```sh
-npm test        # 19 automated tests; no API key needed
-npm run check   # shows which optional services are connected
+### Tests
+```bash
+npm test          # 10 deterministic unit tests, no API key needed
+npm run eval      # 12 evaluation cases: answer key vs rules baseline vs AI (3 repeated runs)
 ```
-
-### Dependencies
-
-| Dependency | Needed? | Used for |
-|---|---|---|
-| Node.js 20.6+ | Required | Runs the server |
-| `@anthropic-ai/sdk` (installed by `npm install`) | For new AI readings only | Calls Claude (`claude-opus-5-5`) |
-| OpenStreetMap services (Overpass, Nominatim) | Internet needed for places that aren't saved | Nearby food, hotels and activities |
-
-### Optional keys
-
-Copy `.env.example` to `.env`, fill in only what you have, and restart. Never commit `.env`.
-
-| Variable | What it turns on |
-|---|---|
-| `ANTHROPIC_API_KEY` | New AI readings. **This costs money:** opening the concert page checks every show that has no saved reading, at about $0.02 each. |
-| `TICKETMASTER_API_KEY`, `SEATGEEK_CLIENT_ID` | Live event feeds, which replace the built-in show list |
-| `SUPABASE_URL`, `SUPABASE_ANON_KEY` | Group chat across devices. Also run `supabase/migrations/202611260001_trip_groups.sql` and turn on anonymous sign-ins. Never use a service-role key. |
-
-## What works, what is simulated, what is not built
-
-### Working
-
-| Feature | Details |
-|---|---|
-| Concert list | Real shows at 9:30 Club, The Anthem, The Atlantis and Lincoln Theatre, checked against the venues' calendars on Dec 7, 2026, with links to the event pages. It is a saved list, not a live feed. |
-| Search, date filter, saved shows | Saved in your browser |
-| AI fee reading | Claude reads each listing's fee text into structured fields, and ordinary code calculates and ranks the totals. Without a key, the site replays saved Claude readings. |
-| Safeguards | Unclear fees are marked "Needs checking" and not ranked. Items that aren't tickets are left out. If the AI is unavailable, the site says so and shows a simple rules-based estimate. |
-| Report and human review | Anyone can report a wrong price, and a reviewer enters their name and decides. Add `?team=1` to the address to see the review queue. Reports stay in that browser. |
-| Plan the night | Nearby places from OpenStreetMap, plus times, a budget and a plan to review and confirm |
-
-### Simulated
-
-| Element | What is simulated |
-|---|---|
-| Seller listings | All six per show, including those named Ticketmaster and SeatGeek, are generated by `lib/allin.js`. They did not come from those companies. |
-| Example all-in prices | Calculated from those listings, so they are **not** what a ticket to that show costs. The built-in list has no real prices, so the listings start from a $60 placeholder. |
-| Group chat without Supabase | Works in one browser only. Invite links don't reach other devices. |
-| Marketing | The Instagram post and landing banner are unpublished drafts. Their $89 to $102 Hozier example comes from the earlier demo lineup. |
-
-### Not connected or not built
-
-- **Live ticket feeds:** code for Ticketmaster and SeatGeek is included, but we have no keys, so it has been tested only with sample data.
-- **Cross-device chat:** the Supabase code and database setup are included, but no project is connected.
-- **Not built:** ticket purchases, user accounts, price alerts and usage tracking on this website.
-
-## Known limitations
-
-- **Saved AI readings cover 136 of the 170 shows** listed on Dec 10, 2026. Without a key, the other 34 (dated Apr 22, 2027 or later) show the rules-based estimate, which can be wrong.
-- **The show list gets out of date.** Past shows drop off, but cancellations, new dates and sell-outs after Dec 7, 2026 don't appear.
-- **The website evaluation used an earlier lineup** of 13 demo shows. The listing format and AI prompt version are the same, but the evaluation has not been rerun on the current shows.
-- **Strong results on simulated text don't prove real-world accuracy.** On 16 real fee-policy quotes, the AI got 11 right. It sent the other 5 to "Needs checking" and made no harmful errors.
-- **Nearby places can be slow or fail** for Lincoln Theatre, which relies on live OpenStreetMap services. Results for the other three venues are saved.
-- **Some page text describes live provider feeds.** That applies only when provider keys are added.
-- **Browser storage only:** clearing browser data deletes saved shows, plans, local chats and reports.
+`npm run eval` writes `evidence/test-results.md` and `.json`. Each AI run costs about a cent or two (it prints the measured cost).
 
 ## How it works
 
-1. `lib/verified-dc-shows.js` supplies the shows, or `lib/ticket-sources.js` does when provider keys are set.
-2. `lib/allin.js` creates the simulated listings and gets a saved or new Claude reading.
-3. Code in the same file calculates totals, ranks listings and flags anything unclear.
-4. `script.js` displays the results and handles reports, reviews, plans and groups.
+| File | What it does |
+|---|---|
+| `lib/data.js` | Synthetic event, seat tiers, section map, and 16 listings with a hidden answer key (`truth`) |
+| `lib/ai.js` | One Claude call reads all listings and returns schema-checked JSON (tier, fees, together, is-ticket, confidence). Cached in `.cache/` |
+| `lib/engine.js` | Rules baseline, all-in maths, filters, ranking, safeguards, human overrides |
+| `lib/scoring.js` | Scores results against the answer key (harmful errors, missed options, field accuracy) |
+| `server.js` | Small Node HTTP server: `/api/compare`, `/api/review`, `/api/alert`, `/api/status` |
+| `public/` | Browser interface |
+| `tests/` | Unit tests and the 12 evaluation cases with criteria fixed in advance |
+| `evidence/` | System diagram, data-and-decision table, test results, stakeholder findings, AI Use Record, contributions |
 
-`server.js` runs everything locally. The files in `api/` are the same endpoints for Vercel, where only saved AI readings are used unless `SNAPPY_LIVE_AI=1` is set.
+**Dependencies:** `@anthropic-ai/sdk`, `zod`. Model: `claude-opus-5-5` at low effort.
 
-## Evidence
+## Data status
+| Item | Status |
+|---|---|
+| Ticket listings | **Synthetic**, written by the team to imitate real seller formats |
+| Seller integrations | **Mock**; no live API, no scraping |
+| Venue seat map | **Simplified and synthetic**; based loosely on Capital One Arena numbering |
+| Price alerts | **Simulated**; stored in `data/alerts.json`, nothing is sent |
+| Personal data | None collected. Search inputs are not stored. Listings sent to Claude contain no personal data |
+| API key | Local `.env` only; never committed, never sent to the browser |
 
-- [Website evaluation](evidence/website-allin-eval.md)
-- [Test on real fee wording](evidence/real-fee-texts-results.md)
-- [Safeguards and human responsibilities](evidence/RESPONSIBLE-OPERATION.md)
-- [Phase 2 system diagram, data table, tests and AI Use Record](snappy/evidence/)
+## Known limitations
+- Results on synthetic listings do not show real-world accuracy. Real fee formats may be messier or change without notice.
+- No authorized live data source has been confirmed; that is the largest open dependency.
+- Claude's output can vary between runs; `npm run eval` measures consistency across 3 runs.
+- The confidence label is the model's own judgement, not a validated probability. It is used only to send listings to review.
+- One event, one venue, 16 listings; seat tiers are hand-defined for that venue.
+- Overrides are stored in a local JSON file (single user, no accounts or authentication).
+- No deployment: the Vercel landing page from Phase 1 cannot run the server; run locally with the steps above.
+- The earlier itinerary prototype (Sept–Nov 2026) is kept unchanged in the team's original `capstone` folder.
 
-Nearby place data © OpenStreetMap contributors.
+## Snapshot
+Dated snapshot for submission: `snappy-phase2-2026-11-13.zip` (excludes `node_modules`, `.env`, `.cache`).

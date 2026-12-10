@@ -1,18 +1,19 @@
 {
-  "name": "snappy-dc-concert-finder",
-  "version": "1.0.0",
+  "name": "snappy-phase2",
+  "version": "0.2.0",
   "private": true,
-  "description": "DC-area concert discovery and ticket starting-price comparison",
+  "type": "module",
+  "description": "Snappy Phase 2 prototype: AI-assisted all-in concert ticket comparison on synthetic listings",
   "scripts": {
     "start": "node --env-file-if-exists=.env server.js",
-    "test": "node --test test/*.test.js",
-    "check": "node --env-file-if-exists=.env scripts/check-setup.js",
-    "eval": "node --env-file-if-exists=.env scripts/eval-allin.js"
+    "test": "node --test tests/*.test.js",
+    "eval": "node --env-file-if-exists=.env scripts/run-eval.js"
   },
   "engines": {
     "node": ">=20.6"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.8.0"
+    "@anthropic-ai/sdk": "^1.8.0",
+    "zod": "^4.6.7"
   }
 }

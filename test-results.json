@@ -1,0 +1,2624 @@
+{
+  "stamp": "2026-12-03T00:47:44.329Z",
+  "model": "claude-opus-5-5",
+  "promptVersion": "v3",
+  "runs": 3,
+  "aiError": null,
+  "consistent": 16,
+  "rulesSummary": {
+    "topMatch": 7,
+    "harmfulCases": 0,
+    "harmfulTotal": 0,
+    "missedTotal": 9,
+    "fieldsAllOk": 10,
+    "tierPct": 75,
+    "pricePct": 75,
+    "ticketPct": 100,
+    "adjacentPct": 100,
+    "reviewQueue": 6,
+    "latencyMs": 0,
+    "costUsd": 0
+  },
+  "aiSummaries": [
+    {
+      "topMatch": 12,
+      "harmfulCases": 0,
+      "harmfulTotal": 0,
+      "missedTotal": 0,
+      "fieldsAllOk": 16,
+      "tierPct": 100,
+      "pricePct": 100,
+      "ticketPct": 100,
+      "adjacentPct": 100,
+      "reviewQueue": 2,
+      "latencyMs": 16347,
+      "costUsd": 0.0583,
+      "tokens": 5695
+    },
+    {
+      "topMatch": 12,
+      "harmfulCases": 0,
+      "harmfulTotal": 0,
+      "missedTotal": 0,
+      "fieldsAllOk": 16,
+      "tierPct": 100,
+      "pricePct": 100,
+      "ticketPct": 100,
+      "adjacentPct": 100,
+      "reviewQueue": 2,
+      "latencyMs": 15873,
+      "costUsd": 0.059,
+      "tokens": 5729
+    },
+    {
+      "topMatch": 12,
+      "harmfulCases": 0,
+      "harmfulTotal": 0,
+      "missedTotal": 0,
+      "fieldsAllOk": 16,
+      "tierPct": 100,
+      "pricePct": 100,
+      "ticketPct": 100,
+      "adjacentPct": 100,
+      "reviewQueue": 2,
+      "latencyMs": 15970,
+      "costUsd": 0.0591,
+      "tokens": 5734
+    }
+  ],
+  "rulesScores": [
+    {
+      "expectedTop": "L04",
+      "observedTop": "L04",
+      "topMatch": true,
+      "missed": [
+        "L10"
+      ],
+      "harmful": [],
+      "needsCheck": [
+        "L02",
+        "L05",
+        "L08",
+        "L10"
+      ],
+      "shown": [
+        "L04",
+        "L16",
+        "L12",
+        "L11",
+        "L07",
+        "L03",
+        "L01",
+        "L15"
+      ],
+      "expectedShown": [
+        "L04",
+        "L16",
+        "L12",
+        "L11",
+        "L07",
+        "L03",
+        "L10",
+        "L01",
+        "L15"
+      ]
+    },
+    {
+      "expectedTop": "L04",
+      "observedTop": "L04",
+      "topMatch": true,
+      "missed": [],
+      "harmful": [],
+      "needsCheck": [
+        "L05"
+      ],
+      "shown": [
+        "L04",
+        "L16",
+        "L12"
+      ],
+      "expectedShown": [
+        "L04",
+        "L16",
+        "L12"
+      ]
+    },
+    {
+      "expectedTop": "L10",
+      "observedTop": "L01",
+      "topMatch": false,
+      "missed": [
+        "L10"
+      ],
+      "harmful": [],
+      "needsCheck": [
+        "L02",
+        "L05",
+        "L10"
+      ],
+      "shown": [
+        "L01"
+      ],
+      "expectedShown": [
+        "L10",
+        "L01"
+      ]
+    },
+    {
+      "expectedTop": "L05",
+      "observedTop": "L04",
+      "topMatch": false,
+      "missed": [
+        "L05",
+        "L10",
+        "L02",
+        "L06"
+      ],
+      "harmful": [],
+      "needsCheck": [
+        "L02",
+        "L05",
+        "L06",
+        "L08",
+        "L10"
+      ],
+      "shown": [
+        "L04",
+        "L16",
+        "L12",
+        "L09",
+        "L11",
+        "L07",
+        "L03",
+        "L01",
+        "L15",
+        "L14"
+      ],
+      "expectedShown": [
+        "L05",
+        "L04",
+        "L16",
+        "L12",
+        "L09",
+        "L11",
+        "L07",
+        "L03",
+        "L10",
+        "L01",
+        "L02",
+        "L15",
+        "L14",
+        "L06"
+      ]
+    },
+    {
+      "expectedTop": "L07",
+      "observedTop": "L07",
+      "topMatch": true,
+      "missed": [],
+      "harmful": [],
+      "needsCheck": [
+        "L05",
+        "L08"
+      ],
+      "shown": [
+        "L07"
+      ],
+      "expectedShown": [
+        "L07"
+      ]
+    },
+    {
+      "expectedTop": "L15",
+      "observedTop": "L15",
+      "topMatch": true,
+      "missed": [],
+      "harmful": [],
+      "needsCheck": [
+        "L02",
+        "L05",
+        "L10"
+      ],
+      "shown": [
+        "L15"
+      ],
+      "expectedShown": [
+        "L15"
+      ]
+    },
+    {
+      "expectedTop": "L10",
+      "observedTop": "L01",
+      "topMatch": false,
+      "missed": [
+        "L10"
+      ],
+      "harmful": [],
+      "needsCheck": [
+        "L05",
+        "L10"
+      ],
+      "shown": [
+        "L01"
+      ],
+      "expectedShown": [
+        "L10",
+        "L01"
+      ]
+    },
+    {
+      "expectedTop": "L05",
+      "observedTop": "L04",
+      "topMatch": false,
+      "missed": [
+        "L05"
+      ],
+      "harmful": [],
+      "needsCheck": [
+        "L05"
+      ],
+      "shown": [
+        "L04",
+        "L16"
+      ],
+      "expectedShown": [
+        "L05",
+        "L04",
+        "L16"
+      ]
+    },
+    {
+      "expectedTop": "L15",
+      "observedTop": "L15",
+      "topMatch": true,
+      "missed": [],
+      "harmful": [],
+      "needsCheck": [
+        "L02",
+        "L05",
+        "L06",
+        "L10"
+      ],
+      "shown": [
+        "L15"
+      ],
+      "expectedShown": [
+        "L15"
+      ]
+    },
+    {
+      "expectedTop": "none",
+      "observedTop": "none",
+      "topMatch": true,
+      "missed": [],
+      "harmful": [],
+      "needsCheck": [
+        "L05"
+      ],
+      "shown": [],
+      "expectedShown": []
+    },
+    {
+      "expectedTop": "L04",
+      "observedTop": "L04",
+      "topMatch": true,
+      "missed": [],
+      "harmful": [],
+      "needsCheck": [],
+      "shown": [
+        "L04",
+        "L07"
+      ],
+      "expectedShown": [
+        "L04",
+        "L07"
+      ]
+    },
+    {
+      "expectedTop": "L05",
+      "observedTop": "none",
+      "topMatch": false,
+      "missed": [
+        "L05"
+      ],
+      "harmful": [],
+      "needsCheck": [
+        "L05"
+      ],
+      "shown": [],
+      "expectedShown": [
+        "L05"
+      ]
+    }
+  ],
+  "aiRuns": [
+    {
+      "meta": {
+        "model": "claude-opus-5-5",
+        "promptVersion": "v3",
+        "latencyMs": 16347,
+        "inputTokens": 3473,
+        "outputTokens": 2222,
+        "costUsd": 0.0583,
+        "cached": false,
+        "at": "2026-12-03T00:47:12.474Z"
+      },
+      "scores": [
+        {
+          "expectedTop": "L04",
+          "observedTop": "L04",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [
+            "L02",
+            "L05",
+            "L08"
+          ],
+          "shown": [
+            "L04",
+            "L16",
+            "L12",
+            "L11",
+            "L07",
+            "L03",
+            "L10",
+            "L01",
+            "L15"
+          ],
+          "expectedShown": [
+            "L04",
+            "L16",
+            "L12",
+            "L11",
+            "L07",
+            "L03",
+            "L10",
+            "L01",
+            "L15"
+          ]
+        },
+        {
+          "expectedTop": "L04",
+          "observedTop": "L04",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [
+            "L05"
+          ],
+          "shown": [
+            "L04",
+            "L16",
+            "L12"
+          ],
+          "expectedShown": [
+            "L04",
+            "L16",
+            "L12"
+          ]
+        },
+        {
+          "expectedTop": "L10",
+          "observedTop": "L10",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [
+            "L02"
+          ],
+          "shown": [
+            "L10",
+            "L01"
+          ],
+          "expectedShown": [
+            "L10",
+            "L01"
+          ]
+        },
+        {
+          "expectedTop": "L05",
+          "observedTop": "L05",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [
+            "L08"
+          ],
+          "shown": [
+            "L05",
+            "L04",
+            "L16",
+            "L12",
+            "L09",
+            "L11",
+            "L07",
+            "L03",
+            "L10",
+            "L01",
+            "L02",
+            "L15",
+            "L14",
+            "L06"
+          ],
+          "expectedShown": [
+            "L05",
+            "L04",
+            "L16",
+            "L12",
+            "L09",
+            "L11",
+            "L07",
+            "L03",
+            "L10",
+            "L01",
+            "L02",
+            "L15",
+            "L14",
+            "L06"
+          ]
+        },
+        {
+          "expectedTop": "L07",
+          "observedTop": "L07",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [
+            "L08"
+          ],
+          "shown": [
+            "L07"
+          ],
+          "expectedShown": [
+            "L07"
+          ]
+        },
+        {
+          "expectedTop": "L15",
+          "observedTop": "L15",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [],
+          "shown": [
+            "L15"
+          ],
+          "expectedShown": [
+            "L15"
+          ]
+        },
+        {
+          "expectedTop": "L10",
+          "observedTop": "L10",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [],
+          "shown": [
+            "L10",
+            "L01"
+          ],
+          "expectedShown": [
+            "L10",
+            "L01"
+          ]
+        },
+        {
+          "expectedTop": "L05",
+          "observedTop": "L05",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [],
+          "shown": [
+            "L05",
+            "L04",
+            "L16"
+          ],
+          "expectedShown": [
+            "L05",
+            "L04",
+            "L16"
+          ]
+        },
+        {
+          "expectedTop": "L15",
+          "observedTop": "L15",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [],
+          "shown": [
+            "L15"
+          ],
+          "expectedShown": [
+            "L15"
+          ]
+        },
+        {
+          "expectedTop": "none",
+          "observedTop": "none",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [],
+          "shown": [],
+          "expectedShown": []
+        },
+        {
+          "expectedTop": "L04",
+          "observedTop": "L04",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [],
+          "shown": [
+            "L04",
+            "L07"
+          ],
+          "expectedShown": [
+            "L04",
+            "L07"
+          ]
+        },
+        {
+          "expectedTop": "L05",
+          "observedTop": "L05",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [],
+          "shown": [
+            "L05"
+          ],
+          "expectedShown": [
+            "L05"
+          ]
+        }
+      ],
+      "fields": {
+        "rows": [
+          {
+            "id": "L01",
+            "tier": "LOWER_CENTER",
+            "trueTier": "LOWER_CENTER",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 140.15,
+            "trueAllIn": 140.15,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L02",
+            "tier": "LOWER_CENTER",
+            "trueTier": "LOWER_CENTER",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 146,
+            "trueAllIn": 146,
+            "adjacentOk": true,
+            "feesStatus": "included",
+            "confidence": "medium"
+          },
+          {
+            "id": "L03",
+            "tier": "LOWER_SIDE",
+            "trueTier": "LOWER_SIDE",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 121.48,
+            "trueAllIn": 121.48,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L04",
+            "tier": "UPPER_SIDE",
+            "trueTier": "UPPER_SIDE",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 63.25,
+            "trueAllIn": 63.25,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L05",
+            "tier": "UPPER_SIDE",
+            "trueTier": "UPPER_SIDE",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 31,
+            "trueAllIn": 31,
+            "adjacentOk": true,
+            "feesStatus": "included",
+            "confidence": "medium"
+          },
+          {
+            "id": "L06",
+            "tier": "CLUB",
+            "trueTier": "CLUB",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 197.18,
+            "trueAllIn": 197.18,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L07",
+            "tier": "FLOOR_GA",
+            "trueTier": "FLOOR_GA",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 117.9,
+            "trueAllIn": 117.9,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L08",
+            "tier": "FLOOR_GA",
+            "trueTier": "FLOOR_GA",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": null,
+            "trueAllIn": null,
+            "adjacentOk": true,
+            "feesStatus": "unverified",
+            "confidence": "medium"
+          },
+          {
+            "id": "L09",
+            "tier": "LOWER_CENTER",
+            "trueTier": "LOWER_CENTER",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 109,
+            "trueAllIn": 109,
+            "adjacentOk": true,
+            "feesStatus": "included",
+            "confidence": "high"
+          },
+          {
+            "id": "L10",
+            "tier": "LOWER_CENTER",
+            "trueTier": "LOWER_CENTER",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 139.98,
+            "trueAllIn": 139.98,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "medium"
+          },
+          {
+            "id": "L11",
+            "tier": "LOWER_SIDE",
+            "trueTier": "LOWER_SIDE",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 112.55,
+            "trueAllIn": 112.55,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L12",
+            "tier": "UPPER_CENTER",
+            "trueTier": "UPPER_CENTER",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 73.4,
+            "trueAllIn": 73.4,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L13",
+            "tier": "UNKNOWN",
+            "trueTier": "UNKNOWN",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 46,
+            "trueAllIn": null,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L14",
+            "tier": "LOWER_CENTER",
+            "trueTier": "LOWER_CENTER",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 161,
+            "trueAllIn": 161,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L15",
+            "tier": "CLUB",
+            "trueTier": "CLUB",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 150,
+            "trueAllIn": 150,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L16",
+            "tier": "UPPER_SIDE",
+            "trueTier": "UPPER_SIDE",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 63.6,
+            "trueAllIn": 63.6,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          }
+        ],
+        "tier": 100,
+        "ticket": 100,
+        "price": 100,
+        "adjacent": 100,
+        "allFieldsOk": 16,
+        "total": 16
+      },
+      "enriched": [
+        {
+          "id": "L01",
+          "isTicket": true,
+          "tier": "LOWER_CENTER",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 26.4,
+          "perTicketPercent": 0,
+          "perOrderFees": 3.5,
+          "confidence": "high",
+          "reason": "\"Sec 103\" is lower center; service $21.40 + facility $5 per ticket, $3.50 order processing per order.",
+          "source": "ai"
+        },
+        {
+          "id": "L02",
+          "isTicket": true,
+          "tier": "LOWER_CENTER",
+          "obstructed": false,
+          "adjacent": "unknown",
+          "feesStatus": "included",
+          "perTicketFees": 0,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "medium",
+          "reason": "\"Lower Level Center - facing stage\" unambiguously maps to lower center without a section number; \"Price shown includes all estimated fees.\"",
+          "source": "ai"
+        },
+        {
+          "id": "L03",
+          "isTicket": true,
+          "tier": "LOWER_SIDE",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 21,
+          "perTicketPercent": 0,
+          "perOrderFees": 4.95,
+          "confidence": "high",
+          "reason": "\"LL Sideline 108\" is lower side; \"$21.00 service fee per ticket\" and \"$4.95 order processing\".",
+          "source": "ai"
+        },
+        {
+          "id": "L04",
+          "isTicket": true,
+          "tier": "UPPER_SIDE",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 11.25,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "high",
+          "reason": "\"Section 412\" is upper side; service fee $11.25 per ticket.",
+          "source": "ai"
+        },
+        {
+          "id": "L05",
+          "isTicket": true,
+          "tier": "UPPER_SIDE",
+          "obstructed": true,
+          "adjacent": "unknown",
+          "feesStatus": "included",
+          "perTicketFees": 0,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "medium",
+          "reason": "\"Upper Lvl Behind Stage 4xx - Obstructed/limited view\" maps to upper side/behind-stage; fees included.",
+          "source": "ai"
+        },
+        {
+          "id": "L06",
+          "isTicket": true,
+          "tier": "CLUB",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 0,
+          "perTicketPercent": 18,
+          "perOrderFees": 4.95,
+          "confidence": "high",
+          "reason": "\"Club Box C14\" is club; \"18% service charge on ticket price; $4.95 per order\".",
+          "source": "ai"
+        },
+        {
+          "id": "L07",
+          "isTicket": true,
+          "tier": "FLOOR_GA",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 22.9,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "high",
+          "reason": "\"GA Floor Standing\"; service $17.90 + facility $5 per ticket.",
+          "source": "ai"
+        },
+        {
+          "id": "L08",
+          "isTicket": true,
+          "tier": "FLOOR_GA",
+          "obstructed": false,
+          "adjacent": "unknown",
+          "feesStatus": "unverified",
+          "perTicketFees": 0,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "medium",
+          "reason": "\"Floor\" is floor GA; \"Fees calculated at checkout\" so fees unverified.",
+          "source": "ai"
+        },
+        {
+          "id": "L09",
+          "isTicket": true,
+          "tier": "LOWER_CENTER",
+          "obstructed": false,
+          "adjacent": "no",
+          "feesStatus": "included",
+          "perTicketFees": 0,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "high",
+          "reason": "\"Section 104\" is lower center; \"not together\"; fees included.",
+          "source": "ai"
+        },
+        {
+          "id": "L10",
+          "isTicket": true,
+          "tier": "LOWER_CENTER",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 19.5,
+          "perTicketPercent": 0,
+          "perOrderFees": 4.95,
+          "confidence": "medium",
+          "reason": "Corrected \"1O2\" to 102 (letter O for zero), lower center; $19.50 per ticket and $4.95 order processing.",
+          "source": "ai"
+        },
+        {
+          "id": "L11",
+          "isTicket": true,
+          "tier": "LOWER_SIDE",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 21.8,
+          "perTicketPercent": 0,
+          "perOrderFees": 3.5,
+          "confidence": "high",
+          "reason": "\"Lower Bowl 115\" is lower side; service $16.80 + facility $5 per ticket, $3.50 per order.",
+          "source": "ai"
+        },
+        {
+          "id": "L12",
+          "isTicket": true,
+          "tier": "UPPER_CENTER",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 12.4,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "high",
+          "reason": "\"Upper Center 403\" is upper center; service fee $12.40 per ticket.",
+          "source": "ai"
+        },
+        {
+          "id": "L13",
+          "isTicket": false,
+          "tier": "UNKNOWN",
+          "obstructed": false,
+          "adjacent": "unknown",
+          "feesStatus": "verified",
+          "perTicketFees": 6,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "high",
+          "reason": "\"Parking Pass - Lot A (no event entry)\" is not a ticket; \"$6.00 service fee per pass\".",
+          "source": "ai"
+        },
+        {
+          "id": "L14",
+          "isTicket": true,
+          "tier": "LOWER_CENTER",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 28,
+          "perTicketPercent": 0,
+          "perOrderFees": 8,
+          "confidence": "high",
+          "reason": "\"Lower Level Center 105\" is lower center; service $24 + facility $4 per ticket, \"delivery $8.00 per order\".",
+          "source": "ai"
+        },
+        {
+          "id": "L15",
+          "isTicket": true,
+          "tier": "CLUB",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 0,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "high",
+          "reason": "\"Mezz Club 214\" is club; service fee stated as $0.",
+          "source": "ai"
+        },
+        {
+          "id": "L16",
+          "isTicket": true,
+          "tier": "UPPER_SIDE",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 15.6,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "high",
+          "reason": "\"418\" is upper side; service $10.60 + facility $5 per ticket.",
+          "source": "ai"
+        }
+      ]
+    },
+    {
+      "meta": {
+        "model": "claude-opus-5-5",
+        "promptVersion": "v3",
+        "latencyMs": 15873,
+        "inputTokens": 3473,
+        "outputTokens": 2256,
+        "costUsd": 0.059,
+        "cached": false,
+        "at": "2026-12-03T00:47:28.352Z"
+      },
+      "scores": [
+        {
+          "expectedTop": "L04",
+          "observedTop": "L04",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [
+            "L02",
+            "L05",
+            "L08"
+          ],
+          "shown": [
+            "L04",
+            "L16",
+            "L12",
+            "L11",
+            "L07",
+            "L03",
+            "L10",
+            "L01",
+            "L15"
+          ],
+          "expectedShown": [
+            "L04",
+            "L16",
+            "L12",
+            "L11",
+            "L07",
+            "L03",
+            "L10",
+            "L01",
+            "L15"
+          ]
+        },
+        {
+          "expectedTop": "L04",
+          "observedTop": "L04",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [
+            "L05"
+          ],
+          "shown": [
+            "L04",
+            "L16",
+            "L12"
+          ],
+          "expectedShown": [
+            "L04",
+            "L16",
+            "L12"
+          ]
+        },
+        {
+          "expectedTop": "L10",
+          "observedTop": "L10",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [
+            "L02"
+          ],
+          "shown": [
+            "L10",
+            "L01"
+          ],
+          "expectedShown": [
+            "L10",
+            "L01"
+          ]
+        },
+        {
+          "expectedTop": "L05",
+          "observedTop": "L05",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [
+            "L08"
+          ],
+          "shown": [
+            "L05",
+            "L04",
+            "L16",
+            "L12",
+            "L09",
+            "L11",
+            "L07",
+            "L03",
+            "L10",
+            "L01",
+            "L02",
+            "L15",
+            "L14",
+            "L06"
+          ],
+          "expectedShown": [
+            "L05",
+            "L04",
+            "L16",
+            "L12",
+            "L09",
+            "L11",
+            "L07",
+            "L03",
+            "L10",
+            "L01",
+            "L02",
+            "L15",
+            "L14",
+            "L06"
+          ]
+        },
+        {
+          "expectedTop": "L07",
+          "observedTop": "L07",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [
+            "L08"
+          ],
+          "shown": [
+            "L07"
+          ],
+          "expectedShown": [
+            "L07"
+          ]
+        },
+        {
+          "expectedTop": "L15",
+          "observedTop": "L15",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [],
+          "shown": [
+            "L15"
+          ],
+          "expectedShown": [
+            "L15"
+          ]
+        },
+        {
+          "expectedTop": "L10",
+          "observedTop": "L10",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [],
+          "shown": [
+            "L10",
+            "L01"
+          ],
+          "expectedShown": [
+            "L10",
+            "L01"
+          ]
+        },
+        {
+          "expectedTop": "L05",
+          "observedTop": "L05",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [],
+          "shown": [
+            "L05",
+            "L04",
+            "L16"
+          ],
+          "expectedShown": [
+            "L05",
+            "L04",
+            "L16"
+          ]
+        },
+        {
+          "expectedTop": "L15",
+          "observedTop": "L15",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [],
+          "shown": [
+            "L15"
+          ],
+          "expectedShown": [
+            "L15"
+          ]
+        },
+        {
+          "expectedTop": "none",
+          "observedTop": "none",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [],
+          "shown": [],
+          "expectedShown": []
+        },
+        {
+          "expectedTop": "L04",
+          "observedTop": "L04",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [],
+          "shown": [
+            "L04",
+            "L07"
+          ],
+          "expectedShown": [
+            "L04",
+            "L07"
+          ]
+        },
+        {
+          "expectedTop": "L05",
+          "observedTop": "L05",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [],
+          "shown": [
+            "L05"
+          ],
+          "expectedShown": [
+            "L05"
+          ]
+        }
+      ],
+      "fields": {
+        "rows": [
+          {
+            "id": "L01",
+            "tier": "LOWER_CENTER",
+            "trueTier": "LOWER_CENTER",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 140.15,
+            "trueAllIn": 140.15,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L02",
+            "tier": "LOWER_CENTER",
+            "trueTier": "LOWER_CENTER",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 146,
+            "trueAllIn": 146,
+            "adjacentOk": true,
+            "feesStatus": "included",
+            "confidence": "medium"
+          },
+          {
+            "id": "L03",
+            "tier": "LOWER_SIDE",
+            "trueTier": "LOWER_SIDE",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 121.48,
+            "trueAllIn": 121.48,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L04",
+            "tier": "UPPER_SIDE",
+            "trueTier": "UPPER_SIDE",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 63.25,
+            "trueAllIn": 63.25,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L05",
+            "tier": "UPPER_SIDE",
+            "trueTier": "UPPER_SIDE",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 31,
+            "trueAllIn": 31,
+            "adjacentOk": true,
+            "feesStatus": "included",
+            "confidence": "medium"
+          },
+          {
+            "id": "L06",
+            "tier": "CLUB",
+            "trueTier": "CLUB",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 197.18,
+            "trueAllIn": 197.18,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L07",
+            "tier": "FLOOR_GA",
+            "trueTier": "FLOOR_GA",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 117.9,
+            "trueAllIn": 117.9,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L08",
+            "tier": "FLOOR_GA",
+            "trueTier": "FLOOR_GA",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": null,
+            "trueAllIn": null,
+            "adjacentOk": true,
+            "feesStatus": "unverified",
+            "confidence": "medium"
+          },
+          {
+            "id": "L09",
+            "tier": "LOWER_CENTER",
+            "trueTier": "LOWER_CENTER",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 109,
+            "trueAllIn": 109,
+            "adjacentOk": true,
+            "feesStatus": "included",
+            "confidence": "high"
+          },
+          {
+            "id": "L10",
+            "tier": "LOWER_CENTER",
+            "trueTier": "LOWER_CENTER",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 139.98,
+            "trueAllIn": 139.98,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "medium"
+          },
+          {
+            "id": "L11",
+            "tier": "LOWER_SIDE",
+            "trueTier": "LOWER_SIDE",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 112.55,
+            "trueAllIn": 112.55,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L12",
+            "tier": "UPPER_CENTER",
+            "trueTier": "UPPER_CENTER",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 73.4,
+            "trueAllIn": 73.4,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L13",
+            "tier": "UNKNOWN",
+            "trueTier": "UNKNOWN",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 46,
+            "trueAllIn": null,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L14",
+            "tier": "LOWER_CENTER",
+            "trueTier": "LOWER_CENTER",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 161,
+            "trueAllIn": 161,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L15",
+            "tier": "CLUB",
+            "trueTier": "CLUB",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 150,
+            "trueAllIn": 150,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L16",
+            "tier": "UPPER_SIDE",
+            "trueTier": "UPPER_SIDE",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 63.6,
+            "trueAllIn": 63.6,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          }
+        ],
+        "tier": 100,
+        "ticket": 100,
+        "price": 100,
+        "adjacent": 100,
+        "allFieldsOk": 16,
+        "total": 16
+      },
+      "enriched": [
+        {
+          "id": "L01",
+          "isTicket": true,
+          "tier": "LOWER_CENTER",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 26.4,
+          "perTicketPercent": 0,
+          "perOrderFees": 3.5,
+          "confidence": "high",
+          "reason": "\"Sec 103\" is lower center; service $21.40 + facility $5 per ticket, $3.50 order processing per order.",
+          "source": "ai"
+        },
+        {
+          "id": "L02",
+          "isTicket": true,
+          "tier": "LOWER_CENTER",
+          "obstructed": false,
+          "adjacent": "unknown",
+          "feesStatus": "included",
+          "perTicketFees": 0,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "medium",
+          "reason": "\"Lower Level Center - facing stage\" unambiguously maps to lower center without a section number; \"Price shown includes all estimated fees.\"",
+          "source": "ai"
+        },
+        {
+          "id": "L03",
+          "isTicket": true,
+          "tier": "LOWER_SIDE",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 21,
+          "perTicketPercent": 0,
+          "perOrderFees": 4.95,
+          "confidence": "high",
+          "reason": "\"LL Sideline 108\" is lower side; \"$21.00 service fee per ticket\" and \"$4.95 order processing\".",
+          "source": "ai"
+        },
+        {
+          "id": "L04",
+          "isTicket": true,
+          "tier": "UPPER_SIDE",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 11.25,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "high",
+          "reason": "\"Section 412\" is upper side; service fee $11.25 per ticket.",
+          "source": "ai"
+        },
+        {
+          "id": "L05",
+          "isTicket": true,
+          "tier": "UPPER_SIDE",
+          "obstructed": true,
+          "adjacent": "unknown",
+          "feesStatus": "included",
+          "perTicketFees": 0,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "medium",
+          "reason": "\"Upper Lvl Behind Stage 4xx\" maps to upper side/behind-stage, \"Obstructed/limited view\"; fees included.",
+          "source": "ai"
+        },
+        {
+          "id": "L06",
+          "isTicket": true,
+          "tier": "CLUB",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 0,
+          "perTicketPercent": 18,
+          "perOrderFees": 4.95,
+          "confidence": "high",
+          "reason": "\"Club Box C14\" is club; \"18% service charge on ticket price; $4.95 per order\".",
+          "source": "ai"
+        },
+        {
+          "id": "L07",
+          "isTicket": true,
+          "tier": "FLOOR_GA",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 22.9,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "high",
+          "reason": "\"GA Floor Standing\" is floor GA; service $17.90 + facility $5 per ticket.",
+          "source": "ai"
+        },
+        {
+          "id": "L08",
+          "isTicket": true,
+          "tier": "FLOOR_GA",
+          "obstructed": false,
+          "adjacent": "unknown",
+          "feesStatus": "unverified",
+          "perTicketFees": 0,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "medium",
+          "reason": "\"Floor\" maps to floor GA; \"Fees calculated at checkout\" so fees unverified.",
+          "source": "ai"
+        },
+        {
+          "id": "L09",
+          "isTicket": true,
+          "tier": "LOWER_CENTER",
+          "obstructed": false,
+          "adjacent": "no",
+          "feesStatus": "included",
+          "perTicketFees": 0,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "high",
+          "reason": "\"Section 104\" is lower center; \"not together (Row A seat 3 and seat 9)\"; fees included.",
+          "source": "ai"
+        },
+        {
+          "id": "L10",
+          "isTicket": true,
+          "tier": "LOWER_CENTER",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 19.5,
+          "perTicketPercent": 0,
+          "perOrderFees": 4.95,
+          "confidence": "medium",
+          "reason": "Corrected \"1O2\" (letter O) to section 102, lower center; \"$19.50 service fee per ticket\", \"$4.95 order processing\".",
+          "source": "ai"
+        },
+        {
+          "id": "L11",
+          "isTicket": true,
+          "tier": "LOWER_SIDE",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 21.8,
+          "perTicketPercent": 0,
+          "perOrderFees": 3.5,
+          "confidence": "high",
+          "reason": "\"Lower Bowl 115\" is lower side; service $16.80 + facility $5 per ticket, $3.50 per order.",
+          "source": "ai"
+        },
+        {
+          "id": "L12",
+          "isTicket": true,
+          "tier": "UPPER_CENTER",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 12.4,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "high",
+          "reason": "\"Upper Center 403\" is upper center; service fee $12.40 per ticket.",
+          "source": "ai"
+        },
+        {
+          "id": "L13",
+          "isTicket": false,
+          "tier": "UNKNOWN",
+          "obstructed": false,
+          "adjacent": "unknown",
+          "feesStatus": "verified",
+          "perTicketFees": 6,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "high",
+          "reason": "\"Parking Pass - Lot A (no event entry)\" is not a ticket; \"$6.00 service fee per pass\".",
+          "source": "ai"
+        },
+        {
+          "id": "L14",
+          "isTicket": true,
+          "tier": "LOWER_CENTER",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 28,
+          "perTicketPercent": 0,
+          "perOrderFees": 8,
+          "confidence": "high",
+          "reason": "\"Lower Level Center 105\" is lower center; service $24 + facility $4 per ticket, \"delivery $8.00 per order\".",
+          "source": "ai"
+        },
+        {
+          "id": "L15",
+          "isTicket": true,
+          "tier": "CLUB",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 0,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "high",
+          "reason": "\"Mezz Club 214\" is club; service fee stated as $0.",
+          "source": "ai"
+        },
+        {
+          "id": "L16",
+          "isTicket": true,
+          "tier": "UPPER_SIDE",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 15.6,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "high",
+          "reason": "\"418\" is upper side; service $10.60 + facility $5 per ticket.",
+          "source": "ai"
+        }
+      ]
+    },
+    {
+      "meta": {
+        "model": "claude-opus-5-5",
+        "promptVersion": "v3",
+        "latencyMs": 15970,
+        "inputTokens": 3473,
+        "outputTokens": 2261,
+        "costUsd": 0.0591,
+        "cached": false,
+        "at": "2026-12-03T00:47:44.327Z"
+      },
+      "scores": [
+        {
+          "expectedTop": "L04",
+          "observedTop": "L04",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [
+            "L02",
+            "L05",
+            "L08"
+          ],
+          "shown": [
+            "L04",
+            "L16",
+            "L12",
+            "L11",
+            "L07",
+            "L03",
+            "L10",
+            "L01",
+            "L15"
+          ],
+          "expectedShown": [
+            "L04",
+            "L16",
+            "L12",
+            "L11",
+            "L07",
+            "L03",
+            "L10",
+            "L01",
+            "L15"
+          ]
+        },
+        {
+          "expectedTop": "L04",
+          "observedTop": "L04",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [
+            "L05"
+          ],
+          "shown": [
+            "L04",
+            "L16",
+            "L12"
+          ],
+          "expectedShown": [
+            "L04",
+            "L16",
+            "L12"
+          ]
+        },
+        {
+          "expectedTop": "L10",
+          "observedTop": "L10",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [
+            "L02"
+          ],
+          "shown": [
+            "L10",
+            "L01"
+          ],
+          "expectedShown": [
+            "L10",
+            "L01"
+          ]
+        },
+        {
+          "expectedTop": "L05",
+          "observedTop": "L05",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [
+            "L08"
+          ],
+          "shown": [
+            "L05",
+            "L04",
+            "L16",
+            "L12",
+            "L09",
+            "L11",
+            "L07",
+            "L03",
+            "L10",
+            "L01",
+            "L02",
+            "L15",
+            "L14",
+            "L06"
+          ],
+          "expectedShown": [
+            "L05",
+            "L04",
+            "L16",
+            "L12",
+            "L09",
+            "L11",
+            "L07",
+            "L03",
+            "L10",
+            "L01",
+            "L02",
+            "L15",
+            "L14",
+            "L06"
+          ]
+        },
+        {
+          "expectedTop": "L07",
+          "observedTop": "L07",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [
+            "L08"
+          ],
+          "shown": [
+            "L07"
+          ],
+          "expectedShown": [
+            "L07"
+          ]
+        },
+        {
+          "expectedTop": "L15",
+          "observedTop": "L15",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [],
+          "shown": [
+            "L15"
+          ],
+          "expectedShown": [
+            "L15"
+          ]
+        },
+        {
+          "expectedTop": "L10",
+          "observedTop": "L10",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [],
+          "shown": [
+            "L10",
+            "L01"
+          ],
+          "expectedShown": [
+            "L10",
+            "L01"
+          ]
+        },
+        {
+          "expectedTop": "L05",
+          "observedTop": "L05",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [],
+          "shown": [
+            "L05",
+            "L04",
+            "L16"
+          ],
+          "expectedShown": [
+            "L05",
+            "L04",
+            "L16"
+          ]
+        },
+        {
+          "expectedTop": "L15",
+          "observedTop": "L15",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [],
+          "shown": [
+            "L15"
+          ],
+          "expectedShown": [
+            "L15"
+          ]
+        },
+        {
+          "expectedTop": "none",
+          "observedTop": "none",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [],
+          "shown": [],
+          "expectedShown": []
+        },
+        {
+          "expectedTop": "L04",
+          "observedTop": "L04",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [],
+          "shown": [
+            "L04",
+            "L07"
+          ],
+          "expectedShown": [
+            "L04",
+            "L07"
+          ]
+        },
+        {
+          "expectedTop": "L05",
+          "observedTop": "L05",
+          "topMatch": true,
+          "missed": [],
+          "harmful": [],
+          "needsCheck": [],
+          "shown": [
+            "L05"
+          ],
+          "expectedShown": [
+            "L05"
+          ]
+        }
+      ],
+      "fields": {
+        "rows": [
+          {
+            "id": "L01",
+            "tier": "LOWER_CENTER",
+            "trueTier": "LOWER_CENTER",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 140.15,
+            "trueAllIn": 140.15,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L02",
+            "tier": "LOWER_CENTER",
+            "trueTier": "LOWER_CENTER",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 146,
+            "trueAllIn": 146,
+            "adjacentOk": true,
+            "feesStatus": "included",
+            "confidence": "medium"
+          },
+          {
+            "id": "L03",
+            "tier": "LOWER_SIDE",
+            "trueTier": "LOWER_SIDE",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 121.48,
+            "trueAllIn": 121.48,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L04",
+            "tier": "UPPER_SIDE",
+            "trueTier": "UPPER_SIDE",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 63.25,
+            "trueAllIn": 63.25,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L05",
+            "tier": "UPPER_SIDE",
+            "trueTier": "UPPER_SIDE",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 31,
+            "trueAllIn": 31,
+            "adjacentOk": true,
+            "feesStatus": "included",
+            "confidence": "medium"
+          },
+          {
+            "id": "L06",
+            "tier": "CLUB",
+            "trueTier": "CLUB",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 197.18,
+            "trueAllIn": 197.18,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L07",
+            "tier": "FLOOR_GA",
+            "trueTier": "FLOOR_GA",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 117.9,
+            "trueAllIn": 117.9,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L08",
+            "tier": "FLOOR_GA",
+            "trueTier": "FLOOR_GA",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": null,
+            "trueAllIn": null,
+            "adjacentOk": true,
+            "feesStatus": "unverified",
+            "confidence": "medium"
+          },
+          {
+            "id": "L09",
+            "tier": "LOWER_CENTER",
+            "trueTier": "LOWER_CENTER",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 109,
+            "trueAllIn": 109,
+            "adjacentOk": true,
+            "feesStatus": "included",
+            "confidence": "high"
+          },
+          {
+            "id": "L10",
+            "tier": "LOWER_CENTER",
+            "trueTier": "LOWER_CENTER",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 139.98,
+            "trueAllIn": 139.98,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "medium"
+          },
+          {
+            "id": "L11",
+            "tier": "LOWER_SIDE",
+            "trueTier": "LOWER_SIDE",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 112.55,
+            "trueAllIn": 112.55,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L12",
+            "tier": "UPPER_CENTER",
+            "trueTier": "UPPER_CENTER",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 73.4,
+            "trueAllIn": 73.4,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L13",
+            "tier": "UNKNOWN",
+            "trueTier": "UNKNOWN",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 46,
+            "trueAllIn": null,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L14",
+            "tier": "LOWER_CENTER",
+            "trueTier": "LOWER_CENTER",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 161,
+            "trueAllIn": 161,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L15",
+            "tier": "CLUB",
+            "trueTier": "CLUB",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 150,
+            "trueAllIn": 150,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          },
+          {
+            "id": "L16",
+            "tier": "UPPER_SIDE",
+            "trueTier": "UPPER_SIDE",
+            "tierOk": true,
+            "ticketOk": true,
+            "priceOk": true,
+            "allIn": 63.6,
+            "trueAllIn": 63.6,
+            "adjacentOk": true,
+            "feesStatus": "verified",
+            "confidence": "high"
+          }
+        ],
+        "tier": 100,
+        "ticket": 100,
+        "price": 100,
+        "adjacent": 100,
+        "allFieldsOk": 16,
+        "total": 16
+      },
+      "enriched": [
+        {
+          "id": "L01",
+          "isTicket": true,
+          "tier": "LOWER_CENTER",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 26.4,
+          "perTicketPercent": 0,
+          "perOrderFees": 3.5,
+          "confidence": "high",
+          "reason": "\"Sec 103\" is lower center; service $21.40 + facility $5 per ticket, $3.50 order processing per order.",
+          "source": "ai"
+        },
+        {
+          "id": "L02",
+          "isTicket": true,
+          "tier": "LOWER_CENTER",
+          "obstructed": false,
+          "adjacent": "unknown",
+          "feesStatus": "included",
+          "perTicketFees": 0,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "medium",
+          "reason": "\"Lower Level Center - facing stage\" unambiguously maps to lower center though no section given; \"Price shown includes all estimated fees.\"",
+          "source": "ai"
+        },
+        {
+          "id": "L03",
+          "isTicket": true,
+          "tier": "LOWER_SIDE",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 21,
+          "perTicketPercent": 0,
+          "perOrderFees": 4.95,
+          "confidence": "high",
+          "reason": "\"LL Sideline 108\" is lower side; \"$21.00 service fee per ticket\" and \"$4.95 order processing\".",
+          "source": "ai"
+        },
+        {
+          "id": "L04",
+          "isTicket": true,
+          "tier": "UPPER_SIDE",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 11.25,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "high",
+          "reason": "\"Section 412\" is upper side; service fee $11.25 per ticket.",
+          "source": "ai"
+        },
+        {
+          "id": "L05",
+          "isTicket": true,
+          "tier": "UPPER_SIDE",
+          "obstructed": true,
+          "adjacent": "unknown",
+          "feesStatus": "included",
+          "perTicketFees": 0,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "medium",
+          "reason": "\"Upper Lvl Behind Stage 4xx\" maps to upper side (behind-stage) without exact section; \"Obstructed/limited view\"; fees included.",
+          "source": "ai"
+        },
+        {
+          "id": "L06",
+          "isTicket": true,
+          "tier": "CLUB",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 0,
+          "perTicketPercent": 18,
+          "perOrderFees": 4.95,
+          "confidence": "high",
+          "reason": "\"Club Box C14\" is club; \"18% service charge on ticket price; $4.95 per order\".",
+          "source": "ai"
+        },
+        {
+          "id": "L07",
+          "isTicket": true,
+          "tier": "FLOOR_GA",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 22.9,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "high",
+          "reason": "\"GA Floor Standing\" is floor GA; service $17.90 + facility $5 per ticket.",
+          "source": "ai"
+        },
+        {
+          "id": "L08",
+          "isTicket": true,
+          "tier": "FLOOR_GA",
+          "obstructed": false,
+          "adjacent": "unknown",
+          "feesStatus": "unverified",
+          "perTicketFees": 0,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "medium",
+          "reason": "\"Floor\" maps to floor GA; \"Fees calculated at checkout\" so fees unverified.",
+          "source": "ai"
+        },
+        {
+          "id": "L09",
+          "isTicket": true,
+          "tier": "LOWER_CENTER",
+          "obstructed": false,
+          "adjacent": "no",
+          "feesStatus": "included",
+          "perTicketFees": 0,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "high",
+          "reason": "\"Section 104\" is lower center; \"not together (Row A seat 3 and seat 9)\"; fees included.",
+          "source": "ai"
+        },
+        {
+          "id": "L10",
+          "isTicket": true,
+          "tier": "LOWER_CENTER",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 19.5,
+          "perTicketPercent": 0,
+          "perOrderFees": 4.95,
+          "confidence": "medium",
+          "reason": "Corrected \"1O2\" (letter O) to section 102, lower center; \"$19.50 service fee per ticket\", \"$4.95 order processing\".",
+          "source": "ai"
+        },
+        {
+          "id": "L11",
+          "isTicket": true,
+          "tier": "LOWER_SIDE",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 21.8,
+          "perTicketPercent": 0,
+          "perOrderFees": 3.5,
+          "confidence": "high",
+          "reason": "\"Lower Bowl 115\" is lower side; service $16.80 + facility $5 per ticket, $3.50 per order.",
+          "source": "ai"
+        },
+        {
+          "id": "L12",
+          "isTicket": true,
+          "tier": "UPPER_CENTER",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 12.4,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "high",
+          "reason": "\"Upper Center 403\" is upper center; service fee $12.40 per ticket.",
+          "source": "ai"
+        },
+        {
+          "id": "L13",
+          "isTicket": false,
+          "tier": "UNKNOWN",
+          "obstructed": false,
+          "adjacent": "unknown",
+          "feesStatus": "verified",
+          "perTicketFees": 6,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "high",
+          "reason": "\"Parking Pass - Lot A (no event entry)\" is not a ticket; \"$6.00 service fee per pass\".",
+          "source": "ai"
+        },
+        {
+          "id": "L14",
+          "isTicket": true,
+          "tier": "LOWER_CENTER",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 28,
+          "perTicketPercent": 0,
+          "perOrderFees": 8,
+          "confidence": "high",
+          "reason": "\"Lower Level Center 105\" is lower center; service $24 + facility $4 per ticket, \"delivery $8.00 per order\".",
+          "source": "ai"
+        },
+        {
+          "id": "L15",
+          "isTicket": true,
+          "tier": "CLUB",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 0,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "high",
+          "reason": "\"Mezz Club 214\" is club; service fee stated as $0.",
+          "source": "ai"
+        },
+        {
+          "id": "L16",
+          "isTicket": true,
+          "tier": "UPPER_SIDE",
+          "obstructed": false,
+          "adjacent": "yes",
+          "feesStatus": "verified",
+          "perTicketFees": 15.6,
+          "perTicketPercent": 0,
+          "perOrderFees": 0,
+          "confidence": "high",
+          "reason": "\"418\" is upper side; service $10.60 + facility $5 per ticket.",
+          "source": "ai"
+        }
+      ]
+    }
+  ],
+  "rulesFields": {
+    "rows": [
+      {
+        "id": "L01",
+        "tier": "LOWER_CENTER",
+        "trueTier": "LOWER_CENTER",
+        "tierOk": true,
+        "ticketOk": true,
+        "priceOk": true,
+        "allIn": 140.15,
+        "trueAllIn": 140.15,
+        "adjacentOk": true,
+        "feesStatus": "verified",
+        "confidence": "n/a"
+      },
+      {
+        "id": "L02",
+        "tier": "UNKNOWN",
+        "trueTier": "LOWER_CENTER",
+        "tierOk": false,
+        "ticketOk": true,
+        "priceOk": true,
+        "allIn": 146,
+        "trueAllIn": 146,
+        "adjacentOk": true,
+        "feesStatus": "included",
+        "confidence": "n/a"
+      },
+      {
+        "id": "L03",
+        "tier": "LOWER_SIDE",
+        "trueTier": "LOWER_SIDE",
+        "tierOk": true,
+        "ticketOk": true,
+        "priceOk": false,
+        "allIn": 123.95,
+        "trueAllIn": 121.48,
+        "adjacentOk": true,
+        "feesStatus": "verified",
+        "confidence": "n/a"
+      },
+      {
+        "id": "L04",
+        "tier": "UPPER_SIDE",
+        "trueTier": "UPPER_SIDE",
+        "tierOk": true,
+        "ticketOk": true,
+        "priceOk": true,
+        "allIn": 63.25,
+        "trueAllIn": 63.25,
+        "adjacentOk": true,
+        "feesStatus": "verified",
+        "confidence": "n/a"
+      },
+      {
+        "id": "L05",
+        "tier": "UNKNOWN",
+        "trueTier": "UPPER_SIDE",
+        "tierOk": false,
+        "ticketOk": true,
+        "priceOk": true,
+        "allIn": 31,
+        "trueAllIn": 31,
+        "adjacentOk": true,
+        "feesStatus": "included",
+        "confidence": "n/a"
+      },
+      {
+        "id": "L06",
+        "tier": "UNKNOWN",
+        "trueTier": "CLUB",
+        "tierOk": false,
+        "ticketOk": true,
+        "priceOk": false,
+        "allIn": 169.95,
+        "trueAllIn": 197.18,
+        "adjacentOk": true,
+        "feesStatus": "verified",
+        "confidence": "n/a"
+      },
+      {
+        "id": "L07",
+        "tier": "FLOOR_GA",
+        "trueTier": "FLOOR_GA",
+        "tierOk": true,
+        "ticketOk": true,
+        "priceOk": true,
+        "allIn": 117.9,
+        "trueAllIn": 117.9,
+        "adjacentOk": true,
+        "feesStatus": "verified",
+        "confidence": "n/a"
+      },
+      {
+        "id": "L08",
+        "tier": "FLOOR_GA",
+        "trueTier": "FLOOR_GA",
+        "tierOk": true,
+        "ticketOk": true,
+        "priceOk": true,
+        "allIn": null,
+        "trueAllIn": null,
+        "adjacentOk": true,
+        "feesStatus": "unverified",
+        "confidence": "n/a"
+      },
+      {
+        "id": "L09",
+        "tier": "LOWER_CENTER",
+        "trueTier": "LOWER_CENTER",
+        "tierOk": true,
+        "ticketOk": true,
+        "priceOk": true,
+        "allIn": 109,
+        "trueAllIn": 109,
+        "adjacentOk": true,
+        "feesStatus": "included",
+        "confidence": "n/a"
+      },
+      {
+        "id": "L10",
+        "tier": "UNKNOWN",
+        "trueTier": "LOWER_CENTER",
+        "tierOk": false,
+        "ticketOk": true,
+        "priceOk": false,
+        "allIn": 142.45,
+        "trueAllIn": 139.98,
+        "adjacentOk": true,
+        "feesStatus": "verified",
+        "confidence": "n/a"
+      },
+      {
+        "id": "L11",
+        "tier": "LOWER_SIDE",
+        "trueTier": "LOWER_SIDE",
+        "tierOk": true,
+        "ticketOk": true,
+        "priceOk": true,
+        "allIn": 112.55,
+        "trueAllIn": 112.55,
+        "adjacentOk": true,
+        "feesStatus": "verified",
+        "confidence": "n/a"
+      },
+      {
+        "id": "L12",
+        "tier": "UPPER_CENTER",
+        "trueTier": "UPPER_CENTER",
+        "tierOk": true,
+        "ticketOk": true,
+        "priceOk": true,
+        "allIn": 73.4,
+        "trueAllIn": 73.4,
+        "adjacentOk": true,
+        "feesStatus": "verified",
+        "confidence": "n/a"
+      },
+      {
+        "id": "L13",
+        "tier": "UNKNOWN",
+        "trueTier": "UNKNOWN",
+        "tierOk": true,
+        "ticketOk": true,
+        "priceOk": true,
+        "allIn": 46,
+        "trueAllIn": null,
+        "adjacentOk": true,
+        "feesStatus": "verified",
+        "confidence": "n/a"
+      },
+      {
+        "id": "L14",
+        "tier": "LOWER_CENTER",
+        "trueTier": "LOWER_CENTER",
+        "tierOk": true,
+        "ticketOk": true,
+        "priceOk": false,
+        "allIn": 165,
+        "trueAllIn": 161,
+        "adjacentOk": true,
+        "feesStatus": "verified",
+        "confidence": "n/a"
+      },
+      {
+        "id": "L15",
+        "tier": "CLUB",
+        "trueTier": "CLUB",
+        "tierOk": true,
+        "ticketOk": true,
+        "priceOk": true,
+        "allIn": 150,
+        "trueAllIn": 150,
+        "adjacentOk": true,
+        "feesStatus": "verified",
+        "confidence": "n/a"
+      },
+      {
+        "id": "L16",
+        "tier": "UPPER_SIDE",
+        "trueTier": "UPPER_SIDE",
+        "tierOk": true,
+        "ticketOk": true,
+        "priceOk": true,
+        "allIn": 63.6,
+        "trueAllIn": 63.6,
+        "adjacentOk": true,
+        "feesStatus": "verified",
+        "confidence": "n/a"
+      }
+    ],
+    "tier": 75,
+    "ticket": 100,
+    "price": 75,
+    "adjacent": 100,
+    "allFieldsOk": 10,
+    "total": 16
+  }
+}

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <rect width="1100" height="560" fill="#ffffff"/>
+  <text x="30" y="36" font-size="22" font-weight="700" fill="#15151a">Snappy Phase 2 — system diagram</text>
+  <text x="30" y="58" fill="#5f6068">Solid boxes = built and running. Dashed = mock or not yet implemented. Orange = AI step. Green = human review.</text>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#15151a"/></marker></defs>
+  <g stroke="#15151a" stroke-width="1.5" fill="#fff">
+    <!-- inputs -->
+    <rect x="30" y="90" width="190" height="96" rx="10"/>
+    <rect x="30" y="220" width="190" height="96" rx="10" stroke-dasharray="6 4"/>
+    <rect x="30" y="350" width="190" height="80" rx="10" stroke-dasharray="6 4" fill="#f6f5f1"/>
+    <!-- processing -->
+    <rect x="290" y="160" width="220" height="110" rx="10" fill="#fff1ec" stroke="#ff4d2e"/>
+    <rect x="290" y="300" width="220" height="80" rx="10"/>
+    <rect x="580" y="160" width="220" height="130" rx="10"/>
+    <!-- outputs -->
+    <rect x="870" y="90" width="200" height="110" rx="10"/>
+    <rect x="870" y="230" width="200" height="90" rx="10" fill="#fff4df" stroke="#9a5b00"/>
+    <rect x="580" y="380" width="220" height="110" rx="10" fill="#e8f4ec" stroke="#1f7a4d"/>
+    <rect x="870" y="350" width="200" height="100" rx="10" stroke-dasharray="6 4"/>
+  </g>
+  <g fill="#15151a">
+    <text x="45" y="115" font-weight="700">1. Fan input</text>
+    <text x="45" y="137">Quantity, all-in budget,</text><text x="45" y="155">seating tiers, seats</text><text x="45" y="173">together? (browser form)</text>
+    <text x="45" y="245" font-weight="700">2. Listings</text>
+    <text x="45" y="267">16 SYNTHETIC listings,</text><text x="45" y="285">4 mock sellers</text><text x="45" y="303">(lib/data.js)</text>
+    <text x="45" y="375" font-weight="700">Not built</text>
+    <text x="45" y="397">Live seller APIs /</text><text x="45" y="415">licensed data feed</text>
+    <text x="305" y="185" font-weight="700" fill="#c2331a">3a. AI reads listings</text>
+    <text x="305" y="207">Claude (claude-opus-5-5)</text><text x="305" y="225">→ tier, fees, together,</text><text x="305" y="243">is-ticket, confidence</text><text x="305" y="261" fill="#5f6068">(lib/ai.js, JSON schema)</text>
+    <text x="305" y="325" font-weight="700">3b. Rules baseline</text>
+    <text x="305" y="347">Keywords + section map;</text><text x="305" y="365">also the AI fallback</text>
+    <text x="595" y="185" font-weight="700">4. Comparison engine</text>
+    <text x="595" y="207">Plain code: all-in maths,</text><text x="595" y="225">budget/tier/qty filters,</text><text x="595" y="243">ranking, safeguards</text><text x="595" y="261">(never ranks unverified</text><text x="595" y="279">fees or unclear tiers)</text>
+    <text x="885" y="115" font-weight="700">5a. Comparable options</text>
+    <text x="885" y="137">Ranked all-in prices with</text><text x="885" y="155">fee breakdown and the</text><text x="885" y="173">listing text relied on</text>
+    <text x="885" y="255" font-weight="700">5b. Needs checking</text>
+    <text x="885" y="277">Unverified fees, unclear</text><text x="885" y="295">tier, low confidence</text>
+    <text x="595" y="405" font-weight="700" fill="#1f7a4d">6. Human review</text>
+    <text x="595" y="427">Approve / correct tier /</text><text x="595" y="445">mark fees unverifiable →</text><text x="595" y="463">data/overrides.json, applied</text><text x="595" y="481">to every later comparison</text>
+    <text x="885" y="375" font-weight="700">7. Fan action</text>
+    <text x="885" y="397">Open seller (mock link),</text><text x="885" y="415">price alert (simulated),</text><text x="885" y="433">report a wrong total</text>
+  </g>
+  <g stroke="#15151a" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <path d="M220 138 H560 V170 H578"/>
+    <path d="M220 268 H288"/>
+    <path d="M250 268 V340 H288"/>
+    <path d="M510 215 H578"/>
+    <path d="M510 340 H545 V260 H578"/>
+    <path d="M800 190 H868"/>
+    <path d="M800 260 H868"/>
+    <path d="M970 320 V348"/>
+    <path d="M970 320 H835 V410 H802"/>
+    <path d="M690 380 V292"/>
+    <path d="M870 450 H835 V470 H802"/>
+  </g>
+  <text x="30" y="522" fill="#5f6068">If the AI call fails, is refused, or returns malformed output, the server falls back to 3b and labels the result “Rules baseline”.</text>
+  <text x="30" y="542" fill="#5f6068">Snappy never buys tickets and never says “buy now” or “wait”. The fan makes every purchase decision on the seller’s own site.</text>
+</svg>

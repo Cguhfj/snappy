@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Snappy — proposed Instagram post</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet" />
+<style>
+  html, body { margin: 0; background: #090912; }
+  .post { position: relative; width: 1080px; height: 1080px; overflow: hidden; box-sizing: border-box; padding: 84px; color: #f7f5ff; font-family: 'Space Grotesk', sans-serif;
+    background: radial-gradient(circle at 18% 12%, rgba(164,119,255,.45), transparent 45%), radial-gradient(circle at 92% 88%, rgba(81,230,255,.28), transparent 45%), #090912; }
+  .tag { font: 500 22px 'DM Mono', monospace; letter-spacing: .12em; color: #51e6ff; }
+  h1 { margin: 40px 0 0; font-size: 104px; line-height: .98; letter-spacing: -.035em; }
+  h1 em { font-style: normal; color: #51e6ff; }
+  .ticket { position: absolute; left: 84px; right: 84px; bottom: 210px; display: grid; grid-template-columns: 1fr auto; gap: 8px 24px; padding: 34px 38px; border: 2px solid rgba(81,230,255,.35); border-radius: 22px; background: rgba(17,17,30,.85); }
+  .ticket small { color: #aaa8bd; font: 500 22px 'DM Mono', monospace; }
+  .ticket b { font-size: 40px; }
+  .ticket .was { color: #aaa8bd; text-decoration: line-through; font-size: 40px; text-align: right; }
+  .ticket .real { color: #51e6ff; font-size: 64px; font-weight: 700; text-align: right; }
+  .foot { position: absolute; left: 84px; right: 84px; bottom: 84px; display: flex; justify-content: space-between; align-items: center; font-size: 30px; }
+  .foot span:last-child { padding: 16px 26px; border-radius: 999px; color: #090912; background: #51e6ff; font-weight: 700; }
+  .proposed { position: absolute; top: 28px; right: 28px; padding: 8px 14px; border-radius: 8px; color: #ffd98a; background: rgba(255,196,80,.12); font: 500 18px 'DM Mono', monospace; }
+</style>
+</head>
+<body>
+  <div class="post">
+    <div class="proposed">PROPOSED · NOT PUBLISHED</div>
+    <div class="tag">SNAPPY · DC CONCERTS</div>
+    <h1>That $89 ticket?<br /><em>It's $102 at checkout.</em></h1>
+    <div class="ticket">
+      <small>HOZIER · THE ANTHEM · EXAMPLE</small><small style="text-align:right">PER TICKET</small>
+      <b>Listed price</b><span class="was">$89.00</span>
+      <b>With every fee</b><span class="real">$102.20</span>
+    </div>
+    <div class="foot"><span>See the all-in price before you buy.</span><span>Link in bio →</span></div>
+  </div>
+</body>
+</html>
