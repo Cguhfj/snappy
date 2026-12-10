@@ -1,0 +1,6 @@
+{
+  "functions": {
+    "api/allin.js": { "includeFiles": "data/**" },
+    "api/places.js": { "includeFiles": "data/**" }
+  }
+}
