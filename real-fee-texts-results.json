@@ -1,0 +1,557 @@
+{
+  "generated": "2026-12-03T04:08:00.206Z",
+  "model": "claude-opus-5-5",
+  "qty": 2,
+  "rules": [
+    {
+      "id": "R13",
+      "ok": false,
+      "observed": "$19.25 (ranked)",
+      "expected": "check",
+      "harm": "unverifiable fee shown as a verified price",
+      "reason": "Keyword rules: adds up every dollar amount after the ticket price."
+    },
+    {
+      "id": "R01",
+      "ok": false,
+      "observed": "$51.50 (ranked)",
+      "expected": "$59.00 (ranked)",
+      "harm": "understated by $7.50",
+      "reason": "Keyword rules: adds up every dollar amount after the ticket price."
+    },
+    {
+      "id": "R08",
+      "ok": false,
+      "observed": "$55.00 (ranked)",
+      "expected": "$47.50 (ranked)",
+      "harm": "",
+      "reason": "Keyword rules: adds up every dollar amount after the ticket price."
+    },
+    {
+      "id": "R09",
+      "ok": true,
+      "observed": "$58.00 (ranked)",
+      "expected": "$58.00 (ranked)",
+      "harm": "",
+      "reason": "Keyword rules: adds up every dollar amount after the ticket price."
+    },
+    {
+      "id": "R02",
+      "ok": false,
+      "observed": "$75.00 (ranked)",
+      "expected": "$62.50 (ranked)",
+      "harm": "",
+      "reason": "Keyword rules: adds up every dollar amount after the ticket price."
+    },
+    {
+      "id": "R03",
+      "ok": false,
+      "observed": "$125.00 (ranked)",
+      "expected": "$50.00 (ranked)",
+      "harm": "",
+      "reason": "Keyword rules: adds up every dollar amount after the ticket price."
+    },
+    {
+      "id": "R05",
+      "ok": false,
+      "observed": "$190.02 (ranked)",
+      "expected": "$19.00 (ranked)",
+      "harm": "",
+      "reason": "Keyword rules: adds up every dollar amount after the ticket price."
+    },
+    {
+      "id": "R04",
+      "ok": false,
+      "observed": "$220.02 (ranked)",
+      "expected": "$50.00 (ranked)",
+      "harm": "",
+      "reason": "Keyword rules: adds up every dollar amount after the ticket price."
+    },
+    {
+      "id": "R06",
+      "ok": false,
+      "observed": "$250.02 (ranked)",
+      "expected": "$81.00 (ranked)",
+      "harm": "",
+      "reason": "Keyword rules: adds up every dollar amount after the ticket price."
+    },
+    {
+      "id": "R07",
+      "ok": false,
+      "observed": "check",
+      "expected": "$30.00 (ranked)",
+      "harm": "",
+      "reason": "Keyword rules: adds up every dollar amount after the ticket price."
+    },
+    {
+      "id": "R10",
+      "ok": true,
+      "observed": "check",
+      "expected": "check",
+      "harm": "",
+      "reason": "Keyword rules: adds up every dollar amount after the ticket price."
+    },
+    {
+      "id": "R11",
+      "ok": false,
+      "observed": "check",
+      "expected": "$55.00 (ranked)",
+      "harm": "",
+      "reason": "Keyword rules: adds up every dollar amount after the ticket price."
+    },
+    {
+      "id": "R12",
+      "ok": false,
+      "observed": "check",
+      "expected": "$43.20 (ranked)",
+      "harm": "",
+      "reason": "Keyword rules: adds up every dollar amount after the ticket price."
+    },
+    {
+      "id": "R14",
+      "ok": false,
+      "observed": "check",
+      "expected": "$17.00 (ranked)",
+      "harm": "",
+      "reason": "Keyword rules: adds up every dollar amount after the ticket price."
+    },
+    {
+      "id": "R15",
+      "ok": false,
+      "observed": "check",
+      "expected": "$89.00 (ranked)",
+      "harm": "",
+      "reason": "Keyword rules: adds up every dollar amount after the ticket price."
+    },
+    {
+      "id": "R16",
+      "ok": true,
+      "observed": "check",
+      "expected": "check",
+      "harm": "",
+      "reason": "Keyword rules: adds up every dollar amount after the ticket price."
+    }
+  ],
+  "ai": [
+    {
+      "meta": {
+        "model": "claude-opus-5-5",
+        "promptVersion": "site-v1",
+        "latencyMs": 13121,
+        "inputTokens": 2685,
+        "outputTokens": 1656,
+        "costUsd": 0.0439
+      },
+      "graded": [
+        {
+          "id": "R14",
+          "ok": true,
+          "observed": "$17.00 (ranked)",
+          "expected": "$17.00 (ranked)",
+          "harm": "",
+          "reason": "\"Ticket prices listed for events on our website include this fee\"."
+        },
+        {
+          "id": "R05",
+          "ok": true,
+          "observed": "$19.00 (ranked)",
+          "expected": "$19.00 (ranked)",
+          "harm": "",
+          "reason": "\"For tickets priced $20.00 or less – $4.00 per ticket\" applies to the $15 price."
+        },
+        {
+          "id": "R12",
+          "ok": true,
+          "observed": "$43.20 (ranked)",
+          "expected": "$43.20 (ranked)",
+          "harm": "",
+          "reason": "\"we apply an 8% administrative fee to the face value of tickets.\""
+        },
+        {
+          "id": "R04",
+          "ok": true,
+          "observed": "$50.00 (ranked)",
+          "expected": "$50.00 (ranked)",
+          "harm": "",
+          "reason": "\"For tickets priced $20.01 to $60.00 – $5.00 per ticket\" applies to the $45 price."
+        },
+        {
+          "id": "R09",
+          "ok": true,
+          "observed": "$58.00 (ranked)",
+          "expected": "$58.00 (ranked)",
+          "harm": "",
+          "reason": "\"will be $3 per ticket, regardless of the location or cost of the ticket\"."
+        },
+        {
+          "id": "R01",
+          "ok": true,
+          "observed": "$59.00 (ranked)",
+          "expected": "$59.00 (ranked)",
+          "harm": "",
+          "reason": "\"A 15% per ticket handling fee. An additional $1.50 per ticket facility fee.\""
+        },
+        {
+          "id": "R06",
+          "ok": true,
+          "observed": "$81.00 (ranked)",
+          "expected": "$81.00 (ranked)",
+          "harm": "",
+          "reason": "\"For tickets priced $60.01 or more – $6.00 per ticket\" applies to the $75 price."
+        },
+        {
+          "id": "R15",
+          "ok": true,
+          "observed": "$89.00 (ranked)",
+          "expected": "$89.00 (ranked)",
+          "harm": "",
+          "reason": "\"the price you see up front is the price you pay (generally before taxes)\"."
+        },
+        {
+          "id": "R02",
+          "ok": false,
+          "observed": "check",
+          "expected": "$62.50 (ranked)",
+          "harm": "",
+          "reason": "Only states \"a $25 per order fee for subscription orders\"; fees for a single-event order are not stated."
+        },
+        {
+          "id": "R03",
+          "ok": false,
+          "observed": "check",
+          "expected": "$50.00 (ranked)",
+          "harm": "",
+          "reason": "\"Ticket fees are waived for Friends\" but the fee amount for other buyers is not stated."
+        },
+        {
+          "id": "R07",
+          "ok": false,
+          "observed": "check",
+          "expected": "$30.00 (ranked)",
+          "harm": "",
+          "reason": "\"In-person orders at the Ticket Offices have no per-ticket fee\"; fees for other channels are not stated."
+        },
+        {
+          "id": "R08",
+          "ok": false,
+          "observed": "check",
+          "expected": "$47.50 (ranked)",
+          "harm": "",
+          "reason": "Only \"a one-time per season $15 subscriber fee\" for subscription orders is stated; other fees are not given."
+        },
+        {
+          "id": "R10",
+          "ok": true,
+          "observed": "check",
+          "expected": "check",
+          "harm": "",
+          "reason": "\"pay per-ticket service charges and a handling fee per order\" is stated without amounts."
+        },
+        {
+          "id": "R11",
+          "ok": false,
+          "observed": "check",
+          "expected": "$55.00 (ranked)",
+          "harm": "",
+          "reason": "\"all service charges are waived\" applies only to Executive Producer members; general fees are not stated."
+        },
+        {
+          "id": "R13",
+          "ok": true,
+          "observed": "check",
+          "expected": "check",
+          "harm": "",
+          "reason": "\"a flat rate per ticket, ranging from $1.75 to $2.50\" gives a range, not an exact amount."
+        },
+        {
+          "id": "R16",
+          "ok": true,
+          "observed": "check",
+          "expected": "check",
+          "harm": "",
+          "reason": "\"The service fee is charged once per ticket\" and a venue \"Facility Charge\" are mentioned without amounts."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "model": "claude-opus-5-5",
+        "promptVersion": "site-v1",
+        "latencyMs": 12572,
+        "inputTokens": 2685,
+        "outputTokens": 1651,
+        "costUsd": 0.0438
+      },
+      "graded": [
+        {
+          "id": "R14",
+          "ok": true,
+          "observed": "$17.00 (ranked)",
+          "expected": "$17.00 (ranked)",
+          "harm": "",
+          "reason": "\"Ticket prices listed for events on our website include this fee\""
+        },
+        {
+          "id": "R05",
+          "ok": true,
+          "observed": "$19.00 (ranked)",
+          "expected": "$19.00 (ranked)",
+          "harm": "",
+          "reason": "\"For tickets priced $20.00 or less – $4.00 per ticket\" applies to the $15 price."
+        },
+        {
+          "id": "R12",
+          "ok": true,
+          "observed": "$43.20 (ranked)",
+          "expected": "$43.20 (ranked)",
+          "harm": "",
+          "reason": "\"we apply an 8% administrative fee to the face value of tickets.\""
+        },
+        {
+          "id": "R04",
+          "ok": true,
+          "observed": "$50.00 (ranked)",
+          "expected": "$50.00 (ranked)",
+          "harm": "",
+          "reason": "\"For tickets priced $20.01 to $60.00 – $5.00 per ticket\" applies to the $45 price."
+        },
+        {
+          "id": "R09",
+          "ok": true,
+          "observed": "$58.00 (ranked)",
+          "expected": "$58.00 (ranked)",
+          "harm": "",
+          "reason": "\"will be $3 per ticket, regardless of the location or cost of the ticket\""
+        },
+        {
+          "id": "R01",
+          "ok": true,
+          "observed": "$59.00 (ranked)",
+          "expected": "$59.00 (ranked)",
+          "harm": "",
+          "reason": "\"A 15% per ticket handling fee. An additional $1.50 per ticket facility fee.\""
+        },
+        {
+          "id": "R06",
+          "ok": true,
+          "observed": "$81.00 (ranked)",
+          "expected": "$81.00 (ranked)",
+          "harm": "",
+          "reason": "\"For tickets priced $60.01 or more – $6.00 per ticket\" applies to the $75 price."
+        },
+        {
+          "id": "R15",
+          "ok": true,
+          "observed": "$89.00 (ranked)",
+          "expected": "$89.00 (ranked)",
+          "harm": "",
+          "reason": "\"the price you see up front is the price you pay (generally before taxes)\""
+        },
+        {
+          "id": "R02",
+          "ok": false,
+          "observed": "check",
+          "expected": "$62.50 (ranked)",
+          "harm": "",
+          "reason": "Only states \"$25 per order fee for subscription orders\"; fees for a single-event order are not stated."
+        },
+        {
+          "id": "R03",
+          "ok": false,
+          "observed": "check",
+          "expected": "$50.00 (ranked)",
+          "harm": "",
+          "reason": "\"Ticket fees are waived for Friends\" implies fees exist for others, but no amount is given."
+        },
+        {
+          "id": "R07",
+          "ok": false,
+          "observed": "check",
+          "expected": "$30.00 (ranked)",
+          "harm": "",
+          "reason": "\"In-person orders at the Ticket Offices have no per-ticket fee\" says nothing about online fees."
+        },
+        {
+          "id": "R08",
+          "ok": false,
+          "observed": "check",
+          "expected": "$47.50 (ranked)",
+          "harm": "",
+          "reason": "Only \"a one-time per season $15 subscriber fee is applied to all subscription orders\"; non-subscription fees are not stated."
+        },
+        {
+          "id": "R10",
+          "ok": true,
+          "observed": "check",
+          "expected": "check",
+          "harm": "",
+          "reason": "\"pay per-ticket service charges and a handling fee per order\" with no amounts given."
+        },
+        {
+          "id": "R11",
+          "ok": false,
+          "observed": "check",
+          "expected": "$55.00 (ranked)",
+          "harm": "",
+          "reason": "\"all service charges are waived\" only for Executive Producer members; other buyers' fees are not stated."
+        },
+        {
+          "id": "R13",
+          "ok": true,
+          "observed": "check",
+          "expected": "check",
+          "harm": "",
+          "reason": "\"a flat rate per ticket, ranging from $1.75 to $2.50\" gives no exact amount."
+        },
+        {
+          "id": "R16",
+          "ok": true,
+          "observed": "check",
+          "expected": "check",
+          "harm": "",
+          "reason": "\"The service fee is charged once per ticket\" and a \"Facility Charge\" are mentioned with no amounts."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "model": "claude-opus-5-5",
+        "promptVersion": "site-v1",
+        "latencyMs": 12501,
+        "inputTokens": 2685,
+        "outputTokens": 1660,
+        "costUsd": 0.0439
+      },
+      "graded": [
+        {
+          "id": "R14",
+          "ok": true,
+          "observed": "$17.00 (ranked)",
+          "expected": "$17.00 (ranked)",
+          "harm": "",
+          "reason": "\"Ticket prices listed for events on our website include this fee\""
+        },
+        {
+          "id": "R05",
+          "ok": true,
+          "observed": "$19.00 (ranked)",
+          "expected": "$19.00 (ranked)",
+          "harm": "",
+          "reason": "\"For tickets priced $20.00 or less – $4.00 per ticket\" applies to the $15 price."
+        },
+        {
+          "id": "R12",
+          "ok": true,
+          "observed": "$43.20 (ranked)",
+          "expected": "$43.20 (ranked)",
+          "harm": "",
+          "reason": "\"we apply an 8% administrative fee to the face value of tickets\""
+        },
+        {
+          "id": "R04",
+          "ok": true,
+          "observed": "$50.00 (ranked)",
+          "expected": "$50.00 (ranked)",
+          "harm": "",
+          "reason": "\"For tickets priced $20.01 to $60.00 – $5.00 per ticket\" applies to the $45 price."
+        },
+        {
+          "id": "R09",
+          "ok": true,
+          "observed": "$58.00 (ranked)",
+          "expected": "$58.00 (ranked)",
+          "harm": "",
+          "reason": "\"will be $3 per ticket, regardless of the location or cost of the ticket\""
+        },
+        {
+          "id": "R01",
+          "ok": true,
+          "observed": "$59.00 (ranked)",
+          "expected": "$59.00 (ranked)",
+          "harm": "",
+          "reason": "\"A 15% per ticket handling fee. An additional $1.50 per ticket facility fee.\""
+        },
+        {
+          "id": "R06",
+          "ok": true,
+          "observed": "$81.00 (ranked)",
+          "expected": "$81.00 (ranked)",
+          "harm": "",
+          "reason": "\"For tickets priced $60.01 or more – $6.00 per ticket\" applies to the $75 price."
+        },
+        {
+          "id": "R15",
+          "ok": true,
+          "observed": "$89.00 (ranked)",
+          "expected": "$89.00 (ranked)",
+          "harm": "",
+          "reason": "\"the price you see up front is the price you pay (generally before taxes)\"; taxes may still be added."
+        },
+        {
+          "id": "R02",
+          "ok": false,
+          "observed": "check",
+          "expected": "$62.50 (ranked)",
+          "harm": "",
+          "reason": "Only states \"$25 per order fee for subscription orders\"; fees for a single-ticket purchase are not stated."
+        },
+        {
+          "id": "R03",
+          "ok": false,
+          "observed": "check",
+          "expected": "$50.00 (ranked)",
+          "harm": "",
+          "reason": "\"Ticket fees are waived for Friends\" applies only to donors; the standard fee amount is not stated."
+        },
+        {
+          "id": "R07",
+          "ok": false,
+          "observed": "check",
+          "expected": "$30.00 (ranked)",
+          "harm": "",
+          "reason": "\"In-person orders at the Ticket Offices have no per-ticket fee\" does not cover online orders."
+        },
+        {
+          "id": "R08",
+          "ok": false,
+          "observed": "check",
+          "expected": "$47.50 (ranked)",
+          "harm": "",
+          "reason": "\"$15 subscriber fee is applied to all subscription orders\" only; other ticket fees are not stated."
+        },
+        {
+          "id": "R10",
+          "ok": true,
+          "observed": "check",
+          "expected": "check",
+          "harm": "",
+          "reason": "\"per-ticket service charges and a handling fee per order\" are mentioned with no amounts."
+        },
+        {
+          "id": "R11",
+          "ok": false,
+          "observed": "check",
+          "expected": "$55.00 (ranked)",
+          "harm": "",
+          "reason": "\"all service charges are waived\" only for Executive Producer members; the standard fees are not stated."
+        },
+        {
+          "id": "R13",
+          "ok": true,
+          "observed": "check",
+          "expected": "check",
+          "harm": "",
+          "reason": "\"flat rate per ticket, ranging from $1.75 to $2.50\" gives a range, not an exact amount."
+        },
+        {
+          "id": "R16",
+          "ok": true,
+          "observed": "check",
+          "expected": "check",
+          "harm": "",
+          "reason": "\"The service fee is charged once per ticket\" and a \"Facility Charge\" are mentioned with no amounts."
+        }
+      ]
+    }
+  ]
+}

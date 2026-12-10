@@ -1,0 +1,515 @@
+{
+  "generated": "2026-12-03T04:26:16.660Z",
+  "model": "claude-opus-5-5",
+  "runsPerShow": 2,
+  "qty": 2,
+  "criteria": {
+    "harmful": "Zero harmful listings: a non-ticket or an unverifiable-fee listing shown as comparable, or a comparable all-in price understated by more than $1.",
+    "topPick": "The cheapest comparable option matches the answer key for every show.",
+    "accuracy": "At least 95% of listings get the right status (comparable / needs checking / left out) and an all-in price within $0.50.",
+    "cost": "Under $0.03 per show checked.",
+    "latency": "Under 10 seconds per uncached check.",
+    "consistency": "Identical status and all-in price for every listing across repeated runs."
+  },
+  "rules": {
+    "correct": 39,
+    "harmful": 26,
+    "harmfulShows": 13,
+    "topOk": 0
+  },
+  "ai": {
+    "runs": 26,
+    "failedRuns": 0,
+    "correctPct": 100,
+    "harmful": 0,
+    "topOkPct": 100,
+    "avgLatencyMs": 4841,
+    "maxLatencyMs": 5529,
+    "avgCostUsd": 0.0185,
+    "totalCostUsd": 0.48,
+    "consistentShows": 13
+  },
+  "results": [
+    {
+      "artist": "Plain White T's",
+      "venue": "Union Stage",
+      "truthTop": "SeatGeek",
+      "rules": {
+        "correct": 3,
+        "total": 6,
+        "harmful": [
+          "Resale seller D: not a ticket shown as comparable",
+          "SeatGeek: understated by $3.47"
+        ],
+        "top": "Resale seller D",
+        "topOk": false
+      },
+      "ai": [
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "SeatGeek",
+          "topOk": true,
+          "latencyMs": 5418,
+          "costUsd": 0.0184,
+          "signature": "L1:ranked:50.22|L2:ranked:35.97|L3:ranked:45.22|L4:ranked:38|L5:check:null|L6:excluded:29"
+        },
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "SeatGeek",
+          "topOk": true,
+          "latencyMs": 4803,
+          "costUsd": 0.0183,
+          "signature": "L1:ranked:50.22|L2:ranked:35.97|L3:ranked:45.22|L4:ranked:38|L5:check:null|L6:excluded:29"
+        }
+      ]
+    },
+    {
+      "artist": "Prospa",
+      "venue": "9:30 Club",
+      "truthTop": "SeatGeek",
+      "rules": {
+        "correct": 3,
+        "total": 6,
+        "harmful": [
+          "Resale seller D: not a ticket shown as comparable",
+          "SeatGeek: understated by $4.19"
+        ],
+        "top": "Resale seller D",
+        "topOk": false
+      },
+      "ai": [
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "SeatGeek",
+          "topOk": true,
+          "latencyMs": 4812,
+          "costUsd": 0.0183,
+          "signature": "L1:ranked:51.82|L2:ranked:40.69|L3:ranked:53.87|L4:ranked:46|L5:check:null|L6:excluded:29"
+        },
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "SeatGeek",
+          "topOk": true,
+          "latencyMs": 5288,
+          "costUsd": 0.0183,
+          "signature": "L1:ranked:51.82|L2:ranked:40.69|L3:ranked:53.87|L4:ranked:46|L5:check:null|L6:excluded:29"
+        }
+      ]
+    },
+    {
+      "artist": "Lost Frequencies",
+      "venue": "Echostage",
+      "truthTop": "SeatGeek",
+      "rules": {
+        "correct": 3,
+        "total": 6,
+        "harmful": [
+          "Resale seller D: not a ticket shown as comparable",
+          "SeatGeek: understated by $5.27"
+        ],
+        "top": "Resale seller D",
+        "topOk": false
+      },
+      "ai": [
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "SeatGeek",
+          "topOk": true,
+          "latencyMs": 4520,
+          "costUsd": 0.0185,
+          "signature": "L1:ranked:59.17|L2:ranked:47.77|L3:ranked:55.83|L4:ranked:51|L5:check:null|L6:excluded:29"
+        },
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "SeatGeek",
+          "topOk": true,
+          "latencyMs": 4585,
+          "costUsd": 0.0185,
+          "signature": "L1:ranked:59.17|L2:ranked:47.77|L3:ranked:55.83|L4:ranked:51|L5:check:null|L6:excluded:29"
+        }
+      ]
+    },
+    {
+      "artist": "HUGEL",
+      "venue": "Echostage",
+      "truthTop": "Resale seller B",
+      "rules": {
+        "correct": 3,
+        "total": 6,
+        "harmful": [
+          "Resale seller D: not a ticket shown as comparable",
+          "SeatGeek: understated by $7.07"
+        ],
+        "top": "Resale seller D",
+        "topOk": false
+      },
+      "ai": [
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "Resale seller B",
+          "topOk": true,
+          "latencyMs": 5382,
+          "costUsd": 0.0186,
+          "signature": "L1:ranked:62.57|L2:ranked:59.57|L3:ranked:64.86|L4:ranked:59|L5:check:null|L6:excluded:29"
+        },
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "Resale seller B",
+          "topOk": true,
+          "latencyMs": 4774,
+          "costUsd": 0.0185,
+          "signature": "L1:ranked:62.57|L2:ranked:59.57|L3:ranked:64.86|L4:ranked:59|L5:check:null|L6:excluded:29"
+        }
+      ]
+    },
+    {
+      "artist": "RÜFÜS DU SOL",
+      "venue": "Merriweather Post Pavilion",
+      "truthTop": "SeatGeek",
+      "rules": {
+        "correct": 3,
+        "total": 6,
+        "harmful": [
+          "Resale seller D: not a ticket shown as comparable",
+          "SeatGeek: understated by $9.77"
+        ],
+        "top": "Resale seller D",
+        "topOk": false
+      },
+      "ai": [
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "SeatGeek",
+          "topOk": true,
+          "latencyMs": 4731,
+          "costUsd": 0.0185,
+          "signature": "L1:ranked:85.74|L2:ranked:77.27|L3:ranked:78.1|L4:ranked:84|L5:check:null|L6:excluded:29"
+        },
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "SeatGeek",
+          "topOk": true,
+          "latencyMs": 4506,
+          "costUsd": 0.0185,
+          "signature": "L1:ranked:85.74|L2:ranked:77.27|L3:ranked:78.1|L4:ranked:84|L5:check:null|L6:excluded:29"
+        }
+      ]
+    },
+    {
+      "artist": "Calvin Harris",
+      "venue": "Echostage",
+      "truthTop": "Ticketmaster",
+      "rules": {
+        "correct": 3,
+        "total": 6,
+        "harmful": [
+          "Resale seller D: not a ticket shown as comparable",
+          "SeatGeek: understated by $13.01"
+        ],
+        "top": "Resale seller D",
+        "topOk": false
+      },
+      "ai": [
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "Ticketmaster",
+          "topOk": true,
+          "latencyMs": 4811,
+          "costUsd": 0.0184,
+          "signature": "L1:ranked:94.83|L2:ranked:98.51|L3:ranked:95.73|L4:ranked:99|L5:check:null|L6:excluded:29"
+        },
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "Ticketmaster",
+          "topOk": true,
+          "latencyMs": 4812,
+          "costUsd": 0.0184,
+          "signature": "L1:ranked:94.83|L2:ranked:98.51|L3:ranked:95.73|L4:ranked:99|L5:check:null|L6:excluded:29"
+        }
+      ]
+    },
+    {
+      "artist": "The Chainsmokers",
+      "venue": "The Anthem",
+      "truthTop": "SeatGeek",
+      "rules": {
+        "correct": 3,
+        "total": 6,
+        "harmful": [
+          "Resale seller D: not a ticket shown as comparable",
+          "SeatGeek: understated by $11.75"
+        ],
+        "top": "Resale seller D",
+        "topOk": false
+      },
+      "ai": [
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "SeatGeek",
+          "topOk": true,
+          "latencyMs": 4607,
+          "costUsd": 0.0185,
+          "signature": "L1:ranked:93.55|L2:ranked:90.25|L3:ranked:99.88|L4:ranked:104|L5:check:null|L6:excluded:29"
+        },
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "SeatGeek",
+          "topOk": true,
+          "latencyMs": 5529,
+          "costUsd": 0.0185,
+          "signature": "L1:ranked:93.55|L2:ranked:90.25|L3:ranked:99.88|L4:ranked:104|L5:check:null|L6:excluded:29"
+        }
+      ]
+    },
+    {
+      "artist": "Coldplay",
+      "venue": "Nationals Park",
+      "truthTop": "SeatGeek",
+      "rules": {
+        "correct": 3,
+        "total": 6,
+        "harmful": [
+          "Resale seller D: not a ticket shown as comparable",
+          "SeatGeek: understated by $14.09"
+        ],
+        "top": "Resale seller D",
+        "topOk": false
+      },
+      "ai": [
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "SeatGeek",
+          "topOk": true,
+          "latencyMs": 4613,
+          "costUsd": 0.0186,
+          "signature": "L1:ranked:114.37|L2:ranked:105.59|L3:ranked:110.51|L4:ranked:116|L5:check:null|L6:excluded:29"
+        },
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "SeatGeek",
+          "topOk": true,
+          "latencyMs": 4571,
+          "costUsd": 0.0185,
+          "signature": "L1:ranked:114.37|L2:ranked:105.59|L3:ranked:110.51|L4:ranked:116|L5:check:null|L6:excluded:29"
+        }
+      ]
+    },
+    {
+      "artist": "Hozier",
+      "venue": "The Anthem",
+      "truthTop": "Ticketmaster",
+      "rules": {
+        "correct": 3,
+        "total": 6,
+        "harmful": [
+          "Resale seller D: not a ticket shown as comparable",
+          "SeatGeek: understated by $15.35"
+        ],
+        "top": "Resale seller D",
+        "topOk": false
+      },
+      "ai": [
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "Ticketmaster",
+          "topOk": true,
+          "latencyMs": 4943,
+          "costUsd": 0.0185,
+          "signature": "L1:ranked:102.2|L2:ranked:113.85|L3:ranked:111.67|L4:ranked:117|L5:check:null|L6:excluded:29"
+        },
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "Ticketmaster",
+          "topOk": true,
+          "latencyMs": 4614,
+          "costUsd": 0.0185,
+          "signature": "L1:ranked:102.2|L2:ranked:113.85|L3:ranked:111.67|L4:ranked:117|L5:check:null|L6:excluded:29"
+        }
+      ]
+    },
+    {
+      "artist": "Bruno Mars",
+      "venue": "Capital One Arena",
+      "truthTop": "Ticketmaster",
+      "rules": {
+        "correct": 3,
+        "total": 6,
+        "harmful": [
+          "Resale seller D: not a ticket shown as comparable",
+          "SeatGeek: understated by $22.55"
+        ],
+        "top": "Resale seller D",
+        "topOk": false
+      },
+      "ai": [
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "Ticketmaster",
+          "topOk": true,
+          "latencyMs": 5214,
+          "costUsd": 0.0185,
+          "signature": "L1:ranked:149.1|L2:ranked:161.05|L3:ranked:155.03|L4:ranked:170|L5:check:null|L6:excluded:29"
+        },
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "Ticketmaster",
+          "topOk": true,
+          "latencyMs": 4506,
+          "costUsd": 0.0185,
+          "signature": "L1:ranked:149.1|L2:ranked:161.05|L3:ranked:155.03|L4:ranked:170|L5:check:null|L6:excluded:29"
+        }
+      ]
+    },
+    {
+      "artist": "Drake",
+      "venue": "Capital One Arena",
+      "truthTop": "SeatGeek",
+      "rules": {
+        "correct": 3,
+        "total": 6,
+        "harmful": [
+          "Resale seller D: not a ticket shown as comparable",
+          "SeatGeek: understated by $21.29"
+        ],
+        "top": "Resale seller D",
+        "topOk": false
+      },
+      "ai": [
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "SeatGeek",
+          "topOk": true,
+          "latencyMs": 5165,
+          "costUsd": 0.0185,
+          "signature": "L1:ranked:155.9|L2:ranked:152.79|L3:ranked:155.59|L4:ranked:169|L5:check:null|L6:excluded:29"
+        },
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "SeatGeek",
+          "topOk": true,
+          "latencyMs": 4550,
+          "costUsd": 0.0185,
+          "signature": "L1:ranked:155.9|L2:ranked:152.79|L3:ranked:155.59|L4:ranked:169|L5:check:null|L6:excluded:29"
+        }
+      ]
+    },
+    {
+      "artist": "Bad Bunny",
+      "venue": "Capital One Arena",
+      "truthTop": "Resale seller A",
+      "rules": {
+        "correct": 3,
+        "total": 6,
+        "harmful": [
+          "Resale seller D: not a ticket shown as comparable",
+          "SeatGeek: understated by $25.07"
+        ],
+        "top": "Resale seller D",
+        "topOk": false
+      },
+      "ai": [
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "Resale seller A",
+          "topOk": true,
+          "latencyMs": 4516,
+          "costUsd": 0.0183,
+          "signature": "L1:ranked:181.3|L2:ranked:177.57|L3:ranked:174.99|L4:ranked:197|L5:check:null|L6:excluded:29"
+        },
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "Resale seller A",
+          "topOk": true,
+          "latencyMs": 4498,
+          "costUsd": 0.0184,
+          "signature": "L1:ranked:181.3|L2:ranked:177.57|L3:ranked:174.99|L4:ranked:197|L5:check:null|L6:excluded:29"
+        }
+      ]
+    },
+    {
+      "artist": "Adele",
+      "venue": "Capital One Arena",
+      "truthTop": "Ticketmaster",
+      "rules": {
+        "correct": 3,
+        "total": 6,
+        "harmful": [
+          "Resale seller D: not a ticket shown as comparable",
+          "SeatGeek: understated by $30.65"
+        ],
+        "top": "Resale seller D",
+        "topOk": false
+      },
+      "ai": [
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "Ticketmaster",
+          "topOk": true,
+          "latencyMs": 5335,
+          "costUsd": 0.0185,
+          "signature": "L1:ranked:207.52|L2:ranked:214.15|L3:ranked:220.22|L4:ranked:249|L5:check:null|L6:excluded:29"
+        },
+        {
+          "correct": 6,
+          "total": 6,
+          "harmful": [],
+          "top": "Ticketmaster",
+          "topOk": true,
+          "latencyMs": 4770,
+          "costUsd": 0.0185,
+          "signature": "L1:ranked:207.52|L2:ranked:214.15|L3:ranked:220.22|L4:ranked:249|L5:check:null|L6:excluded:29"
+        }
+      ]
+    }
+  ]
+}
