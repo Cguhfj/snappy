@@ -2,7 +2,6 @@
 
 Required by Prof. Tadesse's AI Use Policy: what we asked AI to do, what it produced, and what **we** decided. Every team member must be able to explain the code and the claims below.
 
-> **TEAM TO DO:** add screenshots or excerpts of F.E.'s Claude prompts in VS Code that shaped the Sept–Oct landing page and itinerary build.
 
 ## Tools used
 | Tool | Used for | Who |
@@ -11,6 +10,17 @@ Required by Prof. Tadesse's AI Use Policy: what we asked AI to do, what it produ
 | Claude Code (Claude Opus 5.5), Nov 13 2026 | Rebuilt the prototype as the all-in comparison tool described in the brief; wrote the synthetic listings, test cases, eval script, system diagram, data table and draft documents; drafted the updated brief and deck from the team's Phase 1 brief and Phase 2 draft | F.E. (session owner) |
 | Claude Code (Claude Opus 5.5), Nov 30 – Dec 10 2026 | Website work in a Claude project, one thread per task (below) | F.E. (session owner) |
 | Claude API (claude-opus-5-5) | **Inside the product**: reads each listing and returns seat tier, fees, seats-together, is-ticket and confidence | Runs when the app or `npm run eval` is used |
+
+## First prompt (F.E., Sept–Oct 2026 landing page)
+Excerpt of the prompt that started the original landing page, as F.E. pasted it on Dec 11 2026 (the end of the pasted text was cut off):
+
+> Build a simple, modern, mobile-friendly landing page in this folder. The product is Snappy, which helps sports fans, ticketing agencies, and people attending sporting events solve the difficulty of planning and managing the entire experience around attending a sporting event — including transportation, parking, hotels, venue information, delays, weather, food, social coordination, and last-minute game updates. Snappy is an all-in-one sports event itinerary and companion app that helps people plan their trip to a sporting event before, during, and after the game.
+>
+> Features: venues and bookable sporting events in one place; real-time updates on delays, weather and cancellations; group chats for people attending the same event; finding other people if you go alone; nearby hotels, parking, stadium maps, transport and in-stadium food; live updates for people who are late; language support for international fans; post-trip reports.
+>
+> Landing page requirements: (1) hero with headline, short description, "Get Started" button, icons or emojis only, no external images; (2) problem section; (3) solution section; (4) three feature cards: Everything in One Itinerary, Real-Time Game & Travel Updates, Find Your People; (5) three sample testimonials (a sports fan, a ticketing agency representative, someone attending alone), (6) clearly labelled as samples, not real reviews; (7) email signup that saves and sends nothing and just shows "Thank you!"; (8) footer. Design: premium, modern sports-tech startup; clean, energetic, minimal, mobile-first, slightly futuristic, easy to navigate.
+
+**What the team decided later:** the product moved from sporting events to concerts, and then (Phase 2, after the student sessions) to the AI all-in ticket price comparison. The itinerary idea survives as the website's "Plan the night" feature.
 
 ## Important interactions (Claude Code session, Nov 13)
 1. **Prompt (F.E.):** “Take control of my laptop and hand me [the Phase 2] deliverables…” with the assignment table.
