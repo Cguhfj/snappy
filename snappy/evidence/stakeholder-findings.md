@@ -1,9 +1,11 @@
 # Stakeholder findings
 
-> Source: the team's task-based sessions reported in the Phase 2 draft (Oct 28, 2026). **TEAM TO DO before submitting:** attach the session notes, dates, and which teammate ran each session, and check every statement below against those notes. Nothing here was added beyond what the draft reports.
+> **Source:** the team's Phase 2 draft, "Capstone Phase 2, Group 4, October 28, 2026", sections 4.1, 4.3 and 5.1. Checked against the draft on Dec 11 2026; nothing here goes beyond it.
+>
+> **Session record:** 3 in-person sessions on the Foggy Bottom campus (University Student Center and Gelman Library), held on or before Oct 28 2026. The draft does not record each session's date, which session was at which place, or who ran it, and no raw notes or recordings were kept. Phase 1 roles assigned "fan recruitment and sessions" to I.B. and G.I. (planned roles, not a record of who ran them). **TEAM TO DO:** add dates and who ran each session if anyone has them (calendars, group chat).
 
 ## Who we consulted
-- **3 GWU undergraduates** who attend roughly 3–5 concerts a year, in person on the Foggy Bottom campus (University Student Center, Gelman Library).
+- **3 GWU undergraduates** who attend roughly 3–5 concerts a year (the draft says 3–5 in section 4.1 and "an average of three to four" in 5.1), in person on the Foggy Bottom campus (University Student Center, Gelman Library).
 - **Buyers/sponsors:** none yet. No ticket seller, affiliate programme, artist team, or fan club has been contacted. *This is the largest gap in our adoption evidence.*
 
 ## Task investigated
