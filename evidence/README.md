@@ -31,7 +31,7 @@ Limit: the website evaluation used the earlier 13-show demo lineup; it has not b
 |---|---|
 | [System diagram](../snappy/evidence/system-diagram.png) | Input, AI reading, code, output, action and human review. Drawn for the Phase 2 prototype; the website uses the same flow (`lib/allin.js`). |
 | [Data and decision table](../snappy/evidence/data-and-decision-table.md) | Each data source, permission, privacy risk, retention, what the AI may and may not do, and who owns it. |
-| [Responsible operation](RESPONSIBLE-OPERATION.md) | Consequential harm, safeguards in the website, fan recourse, stopping conditions, privacy. **TEAM TO DO:** name the review-queue owner and backup. |
+| [Responsible operation](RESPONSIBLE-OPERATION.md) | Consequential harm, safeguards in the website, fan recourse, stopping conditions, privacy. Review-queue owner: F.E. **TEAM TO DO:** name a backup. |
 
 ## 5. AI Use Record and team contributions
 | Record | Status |

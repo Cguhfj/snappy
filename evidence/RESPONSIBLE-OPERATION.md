@@ -1,6 +1,6 @@
 # Snappy — responsible operation (draft for the team to confirm)
 
-**Team decision needed:** pick the named owner below before Dec 9. Everything else is drafted from how the app actually works.
+Review-queue owner: **F.E.** (named Dec 11 2026). **TEAM TO DO:** name a backup.
 
 ## Consequential harm
 A fan overpays, or buys something that is not a concert ticket, because Snappy showed a wrong all-in price as "comparable". Who bears the error: the fan (money) and Snappy (trust). Measured on simulated listings: the rules baseline did this in all 13 demo shows (26 harmful listings, mostly a parking pass ranked as the cheapest ticket); the AI step did it 0 times in 26 runs (`evidence/website-allin-eval.md`).
@@ -18,8 +18,8 @@ A fan overpays, or buys something that is not a concert ticket, because Snappy s
 | Snappy never buys tickets or recommends when to buy; seller checkout is final | Whole app |
 | Simulated data labeled on every relevant screen | Demo lineup, Sample tags, Simulated listings banner |
 
-## Human owner (to confirm)
-- **Review-queue owner: [team member name — decide]**, backed up by **[second member]**.
+## Human owner
+- **Review-queue owner: F.E.**, backed up by **[TEAM TO DO: name a backup]**.
 - Responsibilities: clear the review queue within 24 hours during a pilot, record each decision, and run the weekly overturn check below.
 - Escalation: if a report suggests a fan was charged more than shown, or a non-ticket was sold as a ticket, the owner pauses the AI step (rules + "Needs checking" only) and tells the team the same day.
 
