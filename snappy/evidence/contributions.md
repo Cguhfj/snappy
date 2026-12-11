@@ -4,9 +4,9 @@
 
 | Member | Phase 1 role | Hands-on build/test task | Reviewed whose work | Business implication they can explain | Sessions attended (feedback session date) |
 |---|---|---|---|---|---|
-| I.B. | Counter-evidence tracking; fan recruitment and sessions | Ran the 3 student task sessions; reviewing | *to confirm* | *to confirm* | |
-| C.B. | Mock-up and backtest logic | Reviewing | *to confirm* | *to confirm* | |
-| G.I. | Fan recruitment and sessions | Reviewing | *to confirm* | *to confirm* | |
+| I.B. | Counter-evidence tracking; fan recruitment and sessions | Ran the 3 student task sessions; reviewing | F.E.'s code and results (reviewers took turns) | *to confirm* | |
+| C.B. | Mock-up and backtest logic | Reviewing | F.E.'s code and results (reviewers took turns) | *to confirm* | |
+| G.I. | Fan recruitment and sessions | Reviewing | F.E.'s code and results (reviewers took turns) | *to confirm* | |
 | F.E. | Synthesis and contribution record; Phase 2 prototype rebuild (Claude Code session, Nov 13) | All the coding: Phase 2 prototype and website; ran the evaluations; checked the fee-test answer key; review-queue owner | *to confirm* | *to confirm* | |
 | E.Q. | Data sourcing and cost checks | Helped with coding at times | *to confirm* | *to confirm* | |
 
