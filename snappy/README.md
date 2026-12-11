@@ -44,7 +44,7 @@ npm run eval      # 12 evaluation cases: answer key vs rules baseline vs AI (3 r
 | `server.js` | Small Node HTTP server: `/api/compare`, `/api/review`, `/api/alert`, `/api/status` |
 | `public/` | Browser interface |
 | `tests/` | Unit tests and the 12 evaluation cases with criteria fixed in advance |
-| `evidence/` | System diagram, data-and-decision table, test results, stakeholder findings, AI Use Record, contributions |
+| `evidence/` | Phase 2 test results. The system diagram, data table, stakeholder findings, AI Use Record and contributions are in the main [`evidence/`](../evidence/) folder |
 
 **Dependencies:** `@anthropic-ai/sdk`, `zod`. Model: `claude-opus-5-5` at low effort.
 

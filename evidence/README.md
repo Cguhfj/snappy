@@ -1,40 +1,57 @@
-# Snappy supporting materials (website)
+# Snappy: supporting materials (evidence folder)
 
-Detailed records for the Snappy website (Group 4, AI Applications in Marketing Strategy, Fall 2026). The report summarises these; the full records stay here.
+Group 4 · AI Applications in Marketing Strategy · Fall 2026. Everything below is in this folder. Teammates are shown by initials.
 
-Code and run instructions: [main README](../README.md). Live demo: https://capstone-seven-ebon.vercel.app (add `?demo=1` for the guided tour).
+Prototype, run steps and limitations: [PROTOTYPE.md](../PROTOTYPE.md). Live demo: https://capstone-seven-ebon.vercel.app
 
-## 1. Sources and anonymised stakeholder findings
-| Record | What it holds |
+## 1. Sources and anonymised customer / stakeholder findings
+| File | What it holds |
 |---|---|
-| [Stakeholder findings](../snappy/evidence/stakeholder-findings.md) | Task sessions with 3 GWU students (anonymised), what we observed vs what they said, and the design changes each objection caused. Source checked against the Oct 28 Phase 2 draft. Sessions run by I.B.; exact dates were not recorded. No buyers or sponsors contacted yet. |
-| [Real fee texts and sources](real-fee-texts.json) | 16 fee-policy quotes copied verbatim from public DC-area venue and seller pages, with URLs and access date (Dec 3 2026). |
-| Concert list source | `lib/verified-dc-shows.js`: real shows from the venues' public calendars (impconcerts.com: 9:30 Club, The Anthem, Atlantis, Lincoln Theatre), checked Dec 7 2026. |
-| [User test and buyer outreach kit](USER-TEST-KIT.md) | Script for the next fan test and buyer outreach emails. **Not run yet.** |
+| [stakeholder-findings.md](stakeholder-findings.md) | 3 GWU students (anonymised) in task-based sessions run by I.B. on or before Oct 28 2026: what we observed, what they said, and the design change each objection caused. No buyers or sponsors contacted yet. |
+| [real-fee-texts.json](real-fee-texts.json) | 16 fee-policy quotes copied word for word from public DC-area venue and seller pages, with URLs and access date (Dec 3 2026). |
+| [USER-TEST-KIT.md](USER-TEST-KIT.md) | Script for the next fan test and buyer outreach emails. Not run yet. |
+| Concert list | `lib/verified-dc-shows.js`: real shows from the venues' public calendars (impconcerts.com: 9:30 Club, The Anthem, Atlantis, Lincoln Theatre), checked Dec 7 2026. |
 
 ## 2. System and marketing tests, with baselines and failures
-| Record | Result |
+| File | Result |
 |---|---|
-| [Website all-in price evaluation](website-allin-eval.md) ([raw JSON](website-allin-eval.json)) | 78 simulated listings, 13 shows. AI: 100% correct, 0 harmful, same result every run. Rules baseline: 39 of 78 correct, **26 harmful** (ranked a parking pass as the cheapest ticket in every show). |
-| [Held-out test on real fee wording](real-fee-texts-results.md) ([raw JSON](real-fee-texts-results.json)) | AI 11 of 16 correct in each of 3 runs, 0 harmful. **Failure:** 5 member-only or conditional fees went to "Needs checking" instead of being priced. Rules 3 of 16, 2 harmful. Answer key checked by F.E. on Dec 11 2026 ([checklist](ANSWER-KEY-CHECK.md)). |
-| Unit tests (`test/`) | 19 automated tests, no API key needed (`npm test`). |
-| [Marketing artifacts](../marketing/MARKETING-ARTIFACTS.md) | Instagram post + landing banner. **Drafts only: not published, no conversion measured.** |
-| [Phase 2 prototype tests](../snappy/evidence/test-results.md) | Earlier comparison engine. AI met harm and accuracy targets but **missed** its cost (about $0.059 vs under $0.05) and latency (about 16 s vs under 15 s) targets. |
+| [website-allin-eval.md](website-allin-eval.md) ([JSON](website-allin-eval.json)) | 78 simulated listings, 13 shows. **AI:** 100% correct, 0 harmful, same answer every run, $0.0185 and 4.8 s per show. **Rules baseline:** 39 of 78 correct, 26 harmful (ranked a parking pass as the cheapest ticket in every show). |
+| [real-fee-texts-results.md](real-fee-texts-results.md) ([JSON](real-fee-texts-results.json)) | Held-out test on real fee wording. **AI:** 11 of 16 correct in each of 3 runs, 0 harmful. **Rules:** 3 of 16, 2 harmful. |
+| [ANSWER-KEY-CHECK.md](ANSWER-KEY-CHECK.md) | Answer key checked by F.E. (Dec 11 2026); key kept as written. |
+| [phase2-test-results.md](phase2-test-results.md) | Phase 2 prototype, 12 cases, 3 AI runs. AI 12 of 12 top picks vs rules 7 of 12, 0 harmful for both. |
+| [marketing/MARKETING-ARTIFACTS.md](marketing/MARKETING-ARTIFACTS.md) | Marketing test: Instagram post ([image](marketing/instagram-post.png)) and landing banner ([screenshot](marketing/landing-from-post.jpg)). Drafts only: not published, no conversion measured. |
+| `test/` in the repository | 19 automated website tests (`npm test`), all passing on Dec 10 2026. |
 
-Limit: the website evaluation used the earlier 13-show demo lineup; it has not been re-run on the current real show list. All seller listings are simulated.
+**Failures we report:** the AI sent 5 of 16 real conditional or member-only fees to "Needs checking" instead of pricing them; the Phase 2 AI missed its cost target (about $0.059 vs under $0.05) and latency target (about 16 s vs under 15 s); the website evaluation used the earlier 13-show demo lineup and has not been re-run on the current real show list; all seller listings are simulated; marketing conversion was not measured.
 
 ## 3. Economic calculations and assumptions
-[Economics](ECONOMICS.md): affiliate revenue of $3 to $9 per referred purchase (assumed 1 to 3% on a $300 order), break-even at about 57,000 to 172,000 purchases a year against the Phase 1 cost estimate, and the measured AI cost of $0.0185 per show. Every revenue figure is an untested assumption.
+| File | What it holds |
+|---|---|
+| [ECONOMICS.md](ECONOMICS.md) | Affiliate revenue of $3 to $9 per referred purchase (assumed 1 to 3% on a $300 order); break-even at about 57,000 to 172,000 purchases a year against the Phase 1 cost estimate of about $515,000; measured AI cost of $0.0185 per show. Each line is marked measured or assumption. |
 
 ## 4. System diagram, data permissions, safeguards and human responsibilities
-| Record | What it holds |
+| File | What it holds |
 |---|---|
-| [System diagram](../snappy/evidence/system-diagram.png) | Input, AI reading, code, output, action and human review. Drawn for the Phase 2 prototype; the website uses the same flow (`lib/allin.js`). |
-| [Data and decision table](../snappy/evidence/data-and-decision-table.md) | Each data source, permission, privacy risk, retention, what the AI may and may not do, and who owns it. |
-| [Responsible operation](RESPONSIBLE-OPERATION.md) | Consequential harm, safeguards in the website, fan recourse, stopping conditions, privacy. Review-queue owner: F.E., backup E.Q. |
+| [system-diagram.png](system-diagram.png) ([SVG](system-diagram.svg)) | Input, AI reading, code, output, action and human review. Drawn for the Phase 2 prototype; the website uses the same flow (`lib/allin.js`). |
+| [data-and-decision-table.md](data-and-decision-table.md) | Phase 2 data sources, access rights, sensitivity, retention, what the AI may and may not do, approvals and owners. |
+| [RESPONSIBLE-OPERATION.md](RESPONSIBLE-OPERATION.md) | Website safeguards, consequential harm, fan recourse, stopping conditions, privacy. Review-queue owner F.E., backup E.Q. |
+
+![System diagram](system-diagram.png)
+
+**Website data and permissions**
+
+| Data | Source | Permission and handling |
+|---|---|---|
+| Concert list | Venues' public event calendars | Public listings; each show links to the venue's own page. Snappy sells nothing. |
+| Seller listings and fees in the price check | Simulated by `lib/allin.js` | Not from any seller, labelled as simulated on screen. |
+| Fee text sent to the AI | The simulated listings | Sent to the Claude API from the server only. No personal data is sent. The key stays in `.env`. |
+| Saved AI readings | `data/allin-cache.json` | Earlier Claude readings, replayed when no key is set. |
+| Nearby places | OpenStreetMap (Overpass, Nominatim) | Open data, © OpenStreetMap contributors. Saved snapshot in `data/places-snapshot.json`. |
+| Saved shows, plans, groups, reports | The fan's own browser | Stored in that browser only. No accounts, nothing sent to a server. |
+| Ticketmaster, SeatGeek, Supabase | Official APIs | Code included, not connected (no keys). Only official APIs, no scraping. |
 
 ## 5. AI Use Record and team contributions
-| Record | Status |
+| File | What it holds |
 |---|---|
-| [AI Use Record](../snappy/evidence/ai-use-record.md) | Tools used (Codex, then Claude in VS Code and Claude Code), F.E.'s first prompt, every website session, key decisions, and checks done by F.E. |
-| [Contributions](../snappy/evidence/contributions.md) | Each member's build/test task, whose work they reviewed and the business point they can explain. Meeting dates not recorded. |
+| [ai-use-record.md](ai-use-record.md) | Tools (Codex, then Claude in VS Code, Claude Code, and the Claude API inside the product), F.E.'s first prompt, every website session from Nov 30 to Dec 10, key decisions and what F.E. checked. |
+| [contributions.md](contributions.md) | Each member's hands-on task, whose work they reviewed and the business point they can explain. Meeting dates were not recorded. |

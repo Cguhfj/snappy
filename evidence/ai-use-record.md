@@ -32,7 +32,7 @@ Excerpt of the prompt that started the original landing page, as F.E. pasted it 
 5. **Testing:** criteria were written in `tests/cases.js` before results were run. The rules baseline was run on Nov 13. AI results come only from real runs of `npm run eval` and are saved in `evidence/test-results.md/.json` with time stamps. **No AI results were typed in by hand.**
 
 ## What we verified ourselves
-- **F.E.** did the team's checks of the AI's work, including the answer key for the real fee wording test (Dec 11 2026, [checklist](../../evidence/ANSWER-KEY-CHECK.md)).
+- **F.E.** did the team's checks of the AI's work, including the answer key for the real fee wording test (Dec 11 2026, [checklist](ANSWER-KEY-CHECK.md)).
 
 ## Limits of AI output we are aware of
 - The listings are synthetic and written by AI with team review. They imitate real formats but are not evidence about real sellers.

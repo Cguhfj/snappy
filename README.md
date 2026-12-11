@@ -101,6 +101,6 @@ Copy `.env.example` to `.env`, fill in only what you have, and restart. Never co
 - [Website evaluation](evidence/website-allin-eval.md)
 - [Test on real fee wording](evidence/real-fee-texts-results.md)
 - [Safeguards and human responsibilities](evidence/RESPONSIBLE-OPERATION.md)
-- [Phase 2 system diagram, data table, tests and AI Use Record](snappy/evidence/)
+- [All supporting materials: sources, tests, economics, diagram, safeguards, AI Use Record, contributions](evidence/)
 
 Nearby place data © OpenStreetMap contributors.

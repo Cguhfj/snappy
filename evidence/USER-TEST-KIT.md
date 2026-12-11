@@ -6,7 +6,7 @@
 
 **Who:** DC-area students who went to at least one paid concert in the last 12 months. Not teammates.
 
-**Setup:** laptop with Snappy open at `http://localhost:3000/?ref=ig`, and `marketing/instagram-post.png` on a phone.
+**Setup:** laptop with Snappy open at `http://localhost:3000/?ref=ig`, and `evidence/marketing/instagram-post.png` on a phone.
 
 **Script**
 1. "We're testing a class prototype, not selling anything. There are no wrong answers. Can I take notes? I won't record your name."

@@ -32,6 +32,6 @@ Link in bio: `http://<snappy-site>/?ref=ig` (screenshot: [`landing-from-post.jpg
 
 Post message ("the listed price isn't the real price") → link in bio → landing banner repeats the same message → one click runs the all-in check on the same example show → fan sees the same $102.20 and can check their own show.
 
-## Test plan (needs real people; see `../evidence/USER-TEST-KIT.md`)
+## Test plan (needs real people; see `../USER-TEST-KIT.md`)
 
 Show the post to 5–8 target students, then hand them the landing page. Record: would they tap the link (yes/no and why), whether they find and press **Check all-in price** without help, time to first check, and what they say they'd do next. Report results as observed behavior vs. stated intent.
