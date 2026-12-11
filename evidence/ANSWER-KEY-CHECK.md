@@ -18,4 +18,6 @@ If the team changes any of these, the AI's answers stay the same, so no re-run i
 ## Cases that look right (11)
 R01, R04, R05, R06, R09, R10, R12, R13, R14, R15, R16: fee text and expected answer agree.
 
-Checked by: ______ (initials)  Date: ______
+Checked by: **F.E.**  Date: **Dec 11 2026**
+
+Decision on the 5 conditional cases: *pending*.

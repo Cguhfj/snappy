@@ -16,7 +16,7 @@ Code and run instructions: [main README](../README.md). Live demo: https://capst
 | Record | Result |
 |---|---|
 | [Website all-in price evaluation](website-allin-eval.md) ([raw JSON](website-allin-eval.json)) | 78 simulated listings, 13 shows. AI: 100% correct, 0 harmful, same result every run. Rules baseline: 39 of 78 correct, **26 harmful** (ranked a parking pass as the cheapest ticket in every show). |
-| [Held-out test on real fee wording](real-fee-texts-results.md) ([raw JSON](real-fee-texts-results.json)) | AI 11 of 16 correct in each of 3 runs, 0 harmful. **Failure:** 5 member-only or conditional fees went to "Needs checking" instead of being priced. Rules 3 of 16, 2 harmful. **TEAM TO DO:** a teammate checks the answer key using [this checklist](ANSWER-KEY-CHECK.md). |
+| [Held-out test on real fee wording](real-fee-texts-results.md) ([raw JSON](real-fee-texts-results.json)) | AI 11 of 16 correct in each of 3 runs, 0 harmful. **Failure:** 5 member-only or conditional fees went to "Needs checking" instead of being priced. Rules 3 of 16, 2 harmful. Answer key checked by F.E. on Dec 11 2026 ([checklist](ANSWER-KEY-CHECK.md)). |
 | Unit tests (`test/`) | 19 automated tests, no API key needed (`npm test`). |
 | [Marketing artifacts](../marketing/MARKETING-ARTIFACTS.md) | Instagram post + landing banner. **Drafts only: not published, no conversion measured.** |
 | [Phase 2 prototype tests](../snappy/evidence/test-results.md) | Earlier comparison engine. AI met harm and accuracy targets but **missed** its cost (about $0.059 vs under $0.05) and latency (about 16 s vs under 15 s) targets. |
