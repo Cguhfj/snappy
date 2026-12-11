@@ -14,7 +14,7 @@ Snappy lists real Washington, DC concerts and shows how AI can turn messy ticket
 | Phase 2 evaluation prototype (local only) | https://github.com/Cguhfj/snappy/tree/main/snappy |
 | Supporting materials | https://github.com/Cguhfj/snappy/tree/main/evidence |
 
-The live site is the Dec 7 2026 build. The repository is newer (Dec 10): it labels simulated prices as "Example all-in price · simulated listings" and includes saved AI readings, so running it locally shows the most current version.
+The live site runs the same code as the repository (redeployed Dec 11 2026). It uses saved AI readings only, so visits never call the AI or need a key. Past shows drop off automatically, so the count goes down over time (168 on Dec 11).
 
 ## Set up and run (website)
 Requires Node.js 20.6 or newer (`node -v`) and a modern browser. No API key is needed.
