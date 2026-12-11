@@ -2,7 +2,7 @@
 
 > **Source:** the team's Phase 2 draft, "Capstone Phase 2, Group 4, October 28, 2026", sections 4.1, 4.3 and 5.1. Checked against the draft on Dec 11 2026; nothing here goes beyond it.
 >
-> **Session record:** 3 in-person sessions on the Foggy Bottom campus (University Student Center and Gelman Library), held on or before Oct 28 2026. The draft does not record each session's date, which session was at which place, or who ran it, and no raw notes or recordings were found on the team laptop (searched Dec 11 2026). Phase 1 roles assigned "fan recruitment and sessions" to I.B. and G.I. (planned roles, not a record of who ran them). **TEAM TO DO:** add dates and who ran each session if anyone has them (calendars, group chat).
+> **Session record:** 3 in-person sessions on the Foggy Bottom campus (University Student Center and Gelman Library), held on or before Oct 28 2026. The draft does not record each session's date, which session was at which place, or who ran it, and no raw notes or recordings were found on the team laptop (searched Dec 11 2026). Phase 1 roles assigned "fan recruitment and sessions" to I.B. and G.I. (planned roles, not a record of who ran them).
 
 ## Who we consulted
 - **3 GWU undergraduates** who attend roughly 3–5 concerts a year (the draft says 3–5 in section 4.1 and "an average of three to four" in 5.1), in person on the Foggy Bottom campus (University Student Center, Gelman Library).

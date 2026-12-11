@@ -7,7 +7,7 @@ Code and run instructions: [main README](../README.md). Live demo: https://capst
 ## 1. Sources and anonymised stakeholder findings
 | Record | What it holds |
 |---|---|
-| [Stakeholder findings](../snappy/evidence/stakeholder-findings.md) | Task sessions with 3 GWU students (anonymised), what we observed vs what they said, and the design changes each objection caused. Source checked against the Oct 28 Phase 2 draft. **TEAM TO DO:** session dates and who ran each (not recorded anywhere). No buyers or sponsors contacted yet. |
+| [Stakeholder findings](../snappy/evidence/stakeholder-findings.md) | Task sessions with 3 GWU students (anonymised), what we observed vs what they said, and the design changes each objection caused. Source checked against the Oct 28 Phase 2 draft. Session dates and who ran each were not recorded. No buyers or sponsors contacted yet. |
 | [Real fee texts and sources](real-fee-texts.json) | 16 fee-policy quotes copied verbatim from public DC-area venue and seller pages, with URLs and access date (Dec 3 2026). |
 | Concert list source | `lib/verified-dc-shows.js`: real shows from the venues' public calendars (impconcerts.com: 9:30 Club, The Anthem, Atlantis, Lincoln Theatre), checked Dec 7 2026. |
 | [User test and buyer outreach kit](USER-TEST-KIT.md) | Script for the next fan test and buyer outreach emails. **Not run yet.** |
