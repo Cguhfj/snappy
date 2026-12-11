@@ -9,6 +9,7 @@ Required by Prof. Tadesse's AI Use Policy: what we asked AI to do, what it produ
 |---|---|---|
 | Claude in VS Code | Original Snappy landing page and the itinerary prototype (Sept–Nov 2026), deployed to Vercel | *Team to fill in* |
 | Claude Code (Claude Opus 5.5), Nov 13 2026 | Rebuilt the prototype as the all-in comparison tool described in the brief; wrote the synthetic listings, test cases, eval script, system diagram, data table and draft documents; drafted the updated brief and deck from the team's Phase 1 brief and Phase 2 draft | F.E. (session owner) |
+| Claude Code (Claude Opus 5.5), Nov 30 – Dec 10 2026 | Website work in a Claude project, one thread per task (below) | F.E. (session owner) |
 | Claude API (claude-opus-5-5) | **Inside the product**: reads each listing and returns seat tier, fees, seats-together, is-ticket and confidence | Runs when the app or `npm run eval` is used |
 
 ## Important interactions (Claude Code session, Nov 13)
@@ -27,3 +28,19 @@ Required by Prof. Tadesse's AI Use Policy: what we asked AI to do, what it produ
 - The listings are synthetic and written by AI with team review. They imitate real formats but are not evidence about real sellers.
 - Claude's readings can change between runs; we measure this (consistency across 3 runs) rather than assume it.
 - A model confidence label is not a validated probability; we use it only to send listings to human review.
+
+
+## Website sessions (Claude Code project, Nov 30 – Dec 10 2026)
+Taken from the project's thread list. Prompts were written by F.E.; each line says what the AI did. **TEAM TO DO:** add what the team decided or rejected in each, where it isn't stated.
+
+| Dates | Task asked | What the AI did |
+|---|---|---|
+| Nov 30 – Dec 3 | Make Snappy fully functional | Added the AI all-in price check to the website (`lib/allin.js`), the review queue, guided demo, the website evaluation (`evidence/website-allin-eval.md`) and the held-out test on real fee wording (`evidence/real-fee-texts-results.md`) |
+| Dec 4 | Demo Snappy in Safari | Ran the demo in Safari |
+| Dec 5 | Deploy Snappy to Vercel for group | Deployed the website to https://capstone-seven-ebon.vercel.app |
+| Dec 7 | Draft my Testing & Results slide | Drafted F.E.'s slide from the measured results |
+| Dec 7 | Show real DC concerts on website | Replaced the fictional demo lineup with real DC shows from venue calendars (`lib/verified-dc-shows.js`), because the team wanted real shows only; redeployed |
+| Dec 8 | Screenshot proof of test improvements | Took before/after screenshots |
+| Dec 10 | Write report's system and testing sections; prototype links and run guide | Drafted report sections, the run guide, this evidence index and `ECONOMICS.md`; relabelled simulated prices on real shows as "Example all-in price · simulated listings"; published the repository |
+
+Decision recorded: teammates appear as initials in this public repository (F.E., Dec 10).
