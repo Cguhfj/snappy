@@ -2,7 +2,7 @@
 
 Group 4 · AI Applications in Marketing Strategy · Fall 2026. Everything below is in this folder. Teammates are shown by initials.
 
-Prototype, run steps and limitations: [PROTOTYPE.md](../PROTOTYPE.md). Live demo: https://capstone-seven-ebon.vercel.app
+Prototype, run steps and limitations: [PROTOTYPE.md](https://github.com/Cguhfj/snappy/blob/main/PROTOTYPE.md). Live demo: https://capstone-seven-ebon.vercel.app
 
 ## 1. Sources and anonymised customer / stakeholder findings
 | File | What it holds |
