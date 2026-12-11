@@ -6,12 +6,12 @@ Required by Prof. Tadesse's AI Use Policy: what we asked AI to do, what it produ
 ## Tools used
 | Tool | Used for | Who |
 |---|---|---|
-| Claude in VS Code | Original Snappy landing page and the itinerary prototype (Sept–Nov 2026), deployed to Vercel | F.E. |
+| Codex (course environment, GPT-5.6 Terra), then Claude in VS Code | Original Snappy landing page and the itinerary prototype (Sept–Nov 2026), deployed to Vercel. The work started in Codex and then moved to Claude. | F.E. |
 | Claude Code (Claude Opus 5.5), Nov 13 2026 | Rebuilt the prototype as the all-in comparison tool described in the brief; wrote the synthetic listings, test cases, eval script, system diagram, data table and draft documents; drafted the updated brief and deck from the team's Phase 1 brief and Phase 2 draft | F.E. (session owner) |
 | Claude Code (Claude Opus 5.5), Nov 30 – Dec 10 2026 | Website work in a Claude project, one thread per task (below) | F.E. (session owner) |
 | Claude API (claude-opus-5-5) | **Inside the product**: reads each listing and returns seat tier, fees, seats-together, is-ticket and confidence | Runs when the app or `npm run eval` is used |
 
-## First prompt (F.E., Sept–Oct 2026 landing page)
+## First prompt (F.E., Sept–Oct 2026 landing page, started in Codex)
 Excerpt of the prompt that started the original landing page, as F.E. pasted it on Dec 11 2026 (the end of the pasted text was cut off):
 
 > Build a simple, modern, mobile-friendly landing page in this folder. The product is Snappy, which helps sports fans, ticketing agencies, and people attending sporting events solve the difficulty of planning and managing the entire experience around attending a sporting event — including transportation, parking, hotels, venue information, delays, weather, food, social coordination, and last-minute game updates. Snappy is an all-in-one sports event itinerary and companion app that helps people plan their trip to a sporting event before, during, and after the game.
