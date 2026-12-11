@@ -41,7 +41,7 @@ Excerpt of the prompt that started the original landing page, as F.E. pasted it 
 
 
 ## Website sessions (Claude Code project, Nov 30 – Dec 10 2026)
-Taken from the project's thread list. Prompts were written by F.E.; each line says what the AI did. **TEAM TO DO:** add what the team decided or rejected in each, where it isn't stated.
+Taken from the project's thread list. Prompts were written by F.E.; each line says what the AI did. F.E. reviewed and approved each change before it was kept.
 
 | Dates | Task asked | What the AI did |
 |---|---|---|

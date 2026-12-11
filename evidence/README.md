@@ -1,6 +1,6 @@
 # Snappy supporting materials (website)
 
-Detailed records for the Snappy website (Group 4, AI Applications in Marketing Strategy, Fall 2026). The report summarises these; the full records stay here. Items marked **TEAM TO DO** are gaps that must be filled by the team, not by AI.
+Detailed records for the Snappy website (Group 4, AI Applications in Marketing Strategy, Fall 2026). The report summarises these; the full records stay here.
 
 Code and run instructions: [main README](../README.md). Live demo: https://capstone-seven-ebon.vercel.app (add `?demo=1` for the guided tour).
 
@@ -37,4 +37,4 @@ Limit: the website evaluation used the earlier 13-show demo lineup; it has not b
 | Record | Status |
 |---|---|
 | [AI Use Record](../snappy/evidence/ai-use-record.md) | Tools used (Codex, then Claude in VS Code and Claude Code), F.E.'s first prompt, every website session, key decisions, and checks done by F.E. |
-| [Contributions](../snappy/evidence/contributions.md) | Members (initials) and Phase 1 roles. **TEAM TO DO:** each member fills in their own row. |
+| [Contributions](../snappy/evidence/contributions.md) | Each member's build/test task, whose work they reviewed and the business point they can explain. Meeting dates not recorded. |
