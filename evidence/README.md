@@ -36,5 +36,5 @@ Limit: the website evaluation used the earlier 13-show demo lineup; it has not b
 ## 5. AI Use Record and team contributions
 | Record | Status |
 |---|---|
-| [AI Use Record](../snappy/evidence/ai-use-record.md) | Tools used and key decisions. **TEAM TO DO:** add the VS Code prompts and one line per person on what they verified. |
+| [AI Use Record](../snappy/evidence/ai-use-record.md) | Tools used (Codex, then Claude in VS Code and Claude Code), F.E.'s first prompt, every website session, key decisions, and checks done by F.E. |
 | [Contributions](../snappy/evidence/contributions.md) | Members (initials) and Phase 1 roles. **TEAM TO DO:** each member fills in their own row. |
